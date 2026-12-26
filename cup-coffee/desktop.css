@@ -1,0 +1,101 @@
+/* комп'ютер і планшет; на телефоні цей файл нічого не змінює */
+@media (min-width:860px) {
+  body { max-width:none; }
+  .hero, .cats, main, .foot { --side:max(32px, calc((100% - 1120px) / 2)); }
+  .hero { padding-left:var(--side); padding-right:var(--side); }
+  .cats { justify-content:center; padding:12px var(--side); }
+  .cats a { font-size:14px; padding:9px 18px; }
+  .cats a:hover { border-color:var(--accent); }
+  main { padding:0 var(--side) 48px; }
+  .sec { padding-top:56px; scroll-margin-top:60px; }
+  .sec h2 { font-size:40px; }
+  .item:hover { transform:translateY(-3px); }
+  .btn:hover { filter:brightness(1.1); }
+
+  .v-board ul, .v-letters ul, .v-paper ul, .v-menu-red ul, .v-form ul { display:block; columns:2; column-gap:48px; }
+  .v-board li, .v-letters li, .v-paper li, .v-menu-red li, .v-form li { break-inside:avoid; }
+  .v-board, .v-letters, .v-paper, .v-form, .v-chips { max-width:920px; margin-left:auto; margin-right:auto; }
+  .v-chips ul { justify-content:center; }
+  .v-chips h2 { text-align:center; }
+
+  .sec > h2, .sec > .kicker, .sec > .note { text-align:center; }
+  .sec h2::before { flex:none; }
+  .v-grid ul, .v-rail ul, .v-wide ul { display:flex; flex-wrap:wrap; justify-content:center; gap:18px; margin:0; padding:0; overflow:visible; }
+  .v-grid li, .v-rail li { flex:0 0 256px; max-width:256px; }
+  .v-wide li { flex:0 0 350px; }
+  .v-rows ul { grid-template-columns:1fr 1fr; gap:14px; }
+
+  .view .card { max-width:460px; }
+}
+
+@media (min-width:860px) {
+  /* перші екрани: у кожного свій */
+  .skin-cup .neon { max-width:620px; margin:0 auto; padding:34px 8px 28px; }
+  .skin-cup .neon em { font-size:120px; }
+  .skin-cup .trio { max-width:860px; margin:40px auto 0; gap:18px; }
+  .skin-cup .trio img { aspect-ratio:1; }
+
+  .skin-white .hero, .skin-room .hero, .skin-grih .hero, .skin-love .hero, .skin-volo .hero { display:grid; grid-template-columns:1fr 1fr; column-gap:56px; grid-template-rows:1fr repeat(6, auto) 1fr; justify-items:center; align-items:center; min-height:min(86vh, 700px); padding-top:40px; padding-bottom:48px; }
+  .skin-white .hero > *, .skin-room .hero > *, .skin-grih .hero > *, .skin-love .hero > *, .skin-volo .hero > * { grid-column:1; }
+
+  .skin-white .hero > :nth-child(1), .skin-room .hero > :nth-child(1), .skin-grih .hero > :nth-child(1), .skin-love .hero > :nth-child(1), .skin-volo .hero > :nth-child(1) { grid-row:2; }
+  .skin-white .hero > :nth-child(2), .skin-room .hero > :nth-child(2), .skin-grih .hero > :nth-child(2), .skin-love .hero > :nth-child(2), .skin-volo .hero > :nth-child(2) { grid-row:3; }
+  .skin-white .hero > :nth-child(3), .skin-room .hero > :nth-child(3), .skin-grih .hero > :nth-child(3), .skin-love .hero > :nth-child(3), .skin-volo .hero > :nth-child(3) { grid-row:4; }
+  .skin-white .hero > :nth-child(4), .skin-room .hero > :nth-child(4), .skin-grih .hero > :nth-child(4), .skin-love .hero > :nth-child(4), .skin-volo .hero > :nth-child(4) { grid-row:5; }
+  .skin-white .hero > :nth-child(5), .skin-room .hero > :nth-child(5), .skin-grih .hero > :nth-child(5), .skin-love .hero > :nth-child(5), .skin-volo .hero > :nth-child(5) { grid-row:6; }
+  .skin-white .hero > :nth-child(6), .skin-room .hero > :nth-child(6), .skin-grih .hero > :nth-child(6), .skin-love .hero > :nth-child(6), .skin-volo .hero > :nth-child(6) { grid-row:7; }
+
+  .skin-white .hero h1 { font-size:clamp(110px, 13vw, 180px); }
+  .skin-white .hero > .big:nth-child(n) { grid-column:2; grid-row:1 / -1; align-self:center; max-width:520px; }
+  .skin-white .strip { max-width:920px; margin:56px auto 0; }
+  .skin-white .strip img { aspect-ratio:1; }
+
+  .skin-room .hero .neon { font-size:92px; }
+  .skin-room .hero .tiles { width:100%; max-width:540px; }
+  .skin-room .tiles i { width:34px; font-size:22px; }
+  .skin-room .hero > .big:nth-child(n) { grid-column:2; grid-row:1 / -1; align-self:center; max-width:520px; margin:0; }
+  .skin-room .shelf { max-width:920px; margin:56px auto 0; }
+  .skin-room .shelf .trio img { aspect-ratio:4/3; }
+
+  .skin-grih .hero h1 { font-size:128px; }
+  .skin-grih .hero h1 span { font-size:56px; }
+  .skin-grih .hero > .duo:nth-child(n) { grid-column:2; grid-row:1 / -1; align-self:center; width:100%; max-width:520px; margin:0; }
+
+  .skin-love .hero > .hearts:nth-child(n) { grid-row:1 / -1; grid-column:1 / -1; }
+  .skin-love .hero h1 { font-size:120px; }
+  .skin-love .hero > .arch:nth-child(n) { grid-column:2; grid-row:1 / -1; align-self:center; width:100%; max-width:420px; margin:0; }
+
+  .skin-volo .brand { font-size:42px; }
+  .skin-volo .hero h1 { font-size:50px; margin-top:34px; }
+  .skin-volo .hero > .frame:nth-child(n) { grid-column:2; grid-row:1 / -1; align-self:center; width:100%; max-width:440px; margin:12px 0; }
+  .skin-volo .v-wide ul { display:grid; grid-template-columns:repeat(4, 1fr); gap:20px; }
+  .skin-volo .v-wide li:nth-child(n) { margin:0; }
+  .skin-volo .v-wide li:nth-child(even) { margin-top:36px; }
+  .skin-volo .v-wide li > div { grid-template-columns:1fr; }
+  .skin-volo .v-wide b { grid-column:1; grid-row:auto; }
+  .skin-volo .order { display:grid; grid-template-columns:1fr 1fr; align-items:center; max-width:920px; margin:64px auto 0; }
+  .skin-volo .order img { height:100%; }
+
+  .skin-highhill .badge { max-width:460px; padding:44px 20px 38px; }
+  .skin-highhill .badge h1 { font-size:64px; }
+  .skin-highhill .v-menu-red { max-width:none; margin:56px calc(-1 * var(--side, 32px)) 0; padding:56px max(32px, calc((100vw - 920px) / 2)) 48px; }
+
+  .skin-heisen .hero > * { max-width:760px; margin-left:auto; margin-right:auto; }
+  .skin-white .sec > h2::before { content:""; flex:1; height:6px; background:#111; }
+  .skin-heisen .clip { max-width:180px; }
+  .skin-heisen .hero .btn { display:block; width:max-content; }
+  .skin-heisen .v-form ul { columns:2; column-gap:0; column-rule:2px solid var(--line); }
+
+  .skin-one .hero h1 { font-size:128px; }
+  .skin-one .hero h1 em { font-size:92px; }
+  .skin-one .hero p:not(.logo) { max-width:460px; font-size:19px; }
+
+  .skin-bun .hero { padding-left:var(--side); }
+  .skin-bun .logo { font-size:110px; }
+  .skin-bun .hero h1 { font-size:46px; }
+  .skin-bun .v-paper { padding:30px 40px; }
+
+  .skin-vintage .ornate { max-width:640px; margin:12px auto; }
+  .skin-vintage .hero > .btn { margin-top:28px; }
+  .skin-vintage .oval { max-width:250px; }
+}
