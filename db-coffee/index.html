@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>DB.coffee — меню (демо)</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="dessert.css">
+<style>:root{}</style>
+</head>
+<body class="grid">
+<header class="top"><h1>DB.coffee</h1><p>Кава, напої та домашні солодощі</p><div class="actions"><a class="btn btn--line" href="#c0">Дивитись меню</a></div></header>
+<nav class="cats"><a href="#c0">Кава</a><a href="#c1">Напої</a><a href="#c2">Солодке</a></nav>
+<main><section class="cat" id="c0"><h2>Кава</h2><ul><li class="item" tabindex="0" role="button"><img src="img/espresso.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Еспресо</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/americano.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Американо</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/cappuccino.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Капучино</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/latte.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Лате</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/flatwhite.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Флет вайт</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/cocoa.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Какао</h3><small></small><b>[ціну уточнити]</b></div></li></ul></section><section class="cat" id="c1"><h2>Напої</h2><ul><li class="item" tabindex="0" role="button"><img src="img/tea.webp" alt="" loading="lazy"><div><h3>Чай</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/lemonade.webp" alt="" loading="lazy"><div><h3>Лимонади</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/juice.webp" alt="" loading="lazy"><div><h3>Фреші</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/strawsm.webp" alt="" loading="lazy"><div><h3>Смузі</h3><small></small><b>[ціну уточнити]</b></div></li></ul></section><section class="cat" id="c2"><h2>Солодке</h2><ul><li class="item" tabindex="0" role="button"><img src="img/tart.webp" alt="" loading="lazy"><div><h3>Тістечка</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/cakeslice.webp" alt="" loading="lazy"><div><h3>Торти</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/pie.webp" alt="" loading="lazy"><div><h3>Пироги</h3><small></small><b>[ціну уточнити]</b></div></li></ul></section></main>
+<footer class="foot"><p>вул. Князя Володимира Великого, 20<br>Пн–Сб 8:00–20:00 · Нд 9:00–20:00</p><a class="btn" href="https://ig.me/m/db.coffee" target="_blank" rel="noopener">Написати в Instagram</a>
+<p>Демо-версія. Фото ілюстративні. Позиції з позначкою «приклад» замінимо на ваші. <a href="credits.html">Автори фото</a></p></footer>
+<div class="view" hidden><div class="card" role="dialog" aria-modal="true" aria-labelledby="vn">
+<button class="x" type="button" aria-label="Закрити">×</button><img alt="">
+<div class="info"><h3 id="vn"></h3><small></small><b></b></div></div></div>
+<script src="view.js"></script>
+<script>
+var links = [].slice.call(document.querySelectorAll('.cats a'));
+function mark() {
+  var n = 0; links.forEach(function (a, i) { if (document.querySelector(a.hash).getBoundingClientRect().top <= 110) n = i; });
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) n = links.length - 1;
+  links.forEach(function (a, i) { a.classList.toggle('on', i === n); });
+}
+addEventListener('scroll', mark, { passive: true }); mark();
+</script>
+</body>
+</html>

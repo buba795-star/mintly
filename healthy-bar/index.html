@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Healthy Bar — меню (демо)</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="craft.css">
+<style>:root{--accent:#4F6B2E;--on-accent:#FFFFFF;--btn-bg:#4F6B2E;--btn-text:#FFFFFF;}</style>
+</head>
+<body class="">
+<header class="top"><h1>Healthy Bar</h1><p>Десерти без цукру, глютену та лактози</p><div class="actions"><a class="btn btn--line" href="#c0">Дивитись меню</a></div></header>
+<nav class="cats"><a href="#c0">Торти та десерти</a><a href="#c1">Випічка та снеки</a></nav>
+<main><section class="cat" id="c0"><h2>Торти та десерти</h2><ul><li class="item" tabindex="0" role="button"><img src="img/medovik.webp" alt="" loading="lazy"><div><h3>Веганський «Медовик»</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/mura.webp" alt="" loading="lazy"><div><h3>Лимонний «Медовик»</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/napoleon.webp" alt="" loading="lazy"><div><h3>Вертикальний торт «Наполеон»</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/roulade.webp" alt="" loading="lazy"><div><h3>Меренговий рулет</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/poppy.webp" alt="" loading="lazy"><div><h3>Маковий рулет</h3><small>з кокосовим цукром</small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/mousse.webp" alt="" loading="lazy"><div><h3>Ягідний мус</h3><small></small><b>[ціну уточнити]</b></div></li></ul></section><section class="cat" id="c1"><h2>Випічка та снеки</h2><ul><li class="item" tabindex="0" role="button"><img src="img/eclair.webp" alt="" loading="lazy"><div><h3>Еклери без цукру та глютену</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/muffin.webp" alt="" loading="lazy"><div><h3>Кекси</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/bar.webp" alt="" loading="lazy"><div><h3>Батончики з кокосом та горішками</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/syrok.webp" alt="" loading="lazy"><div><h3>Фітнес-сирки</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/nutstick.webp" alt="" loading="lazy"><div><h3>Горіхова паличка</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/zefir.webp" alt="" loading="lazy"><div><h3>Зефір</h3><small></small><b>[ціну уточнити]</b></div></li></ul></section></main>
+<footer class="foot"><p>вул. Дмитра Донцова, 2А (біля входу на Нагорний ринок)<br>[години роботи уточнити]</p><p>[контакт уточнити]</p>
+<p>Демо-версія. Фото ілюстративні. <a href="credits.html">Автори фото</a></p></footer>
+<div class="view" hidden><div class="card" role="dialog" aria-modal="true" aria-labelledby="vn">
+<button class="x" type="button" aria-label="Закрити">×</button><img alt="">
+<div class="info"><h3 id="vn"></h3><small></small><b></b></div></div></div>
+<script src="view.js"></script>
+<script>
+var links = [].slice.call(document.querySelectorAll('.cats a'));
+function mark() {
+  var n = 0; links.forEach(function (a, i) { if (document.querySelector(a.hash).getBoundingClientRect().top <= 110) n = i; });
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) n = links.length - 1;
+  links.forEach(function (a, i) { a.classList.toggle('on', i === n); });
+}
+addEventListener('scroll', mark, { passive: true }); mark();
+</script>
+</body>
+</html>

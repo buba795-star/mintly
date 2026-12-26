@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Кохання — меню (демо)</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="season.css">
+<style>:root{}</style>
+</head>
+<body class="">
+<header class="top"><h1>Кохання</h1><p>Кав’ярня: корпусні десерти, авторська кава та млинці</p><div class="actions"><a class="btn btn--line" href="#c0">Дивитись меню</a></div></header>
+<nav class="cats"><a href="#c0">Десерти</a><a href="#c1">Напої</a><a href="#c2">Солоне та млинці</a></nav>
+<main><section class="cat" id="c0"><h2>Десерти</h2><ul><li class="item" tabindex="0" role="button"><img src="img/mousse.webp" alt="" loading="lazy"><div><h3>Корпусні тістечка</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/mousse2.webp" alt="" loading="lazy"><div><h3>Мусові десерти</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/macaron2.webp" alt="" loading="lazy"><div><h3>Макарони</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/choux.webp" alt="" loading="lazy"><div><h3>Шу</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/cinnabon.webp" alt="" loading="lazy"><div><h3>Синабони</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/cakeslice.webp" alt="" loading="lazy"><div><h3>Торти шматочками</h3><small></small><b>[ціну уточнити]</b></div></li></ul></section><section class="cat" id="c1"><h2>Напої</h2><ul><li class="item" tabindex="0" role="button"><img src="img/latte.webp" alt="" loading="lazy"><div><h3>Авторська кава та кавові мікси</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/bubble.webp" alt="" loading="lazy"><div><h3>Bubble tea</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/shake.webp" alt="" loading="lazy"><div><h3>Мілкшейки</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/tea.webp" alt="" loading="lazy"><div><h3>Авторські чаї</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/mulled.webp" alt="" loading="lazy"><div><h3>Глінтвейн</h3><small></small><b>[ціну уточнити]</b></div></li></ul></section><section class="cat" id="c2"><h2>Солоне та млинці</h2><ul><li class="item" tabindex="0" role="button"><img src="img/crham.webp" alt="" loading="lazy"><div><h3>Круасан з шинкою</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/crchick.webp" alt="" loading="lazy"><div><h3>Круасан з куркою су-від</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/crfish.webp" alt="" loading="lazy"><div><h3>Круасан з лососем та авокадо</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/pancakes.webp" alt="" loading="lazy"><div><h3>Млинці</h3><small>з різними начинками</small><b>[ціну уточнити]</b></div></li></ul></section></main>
+<footer class="foot"><p>пров. Добровольців, 23<br>[години роботи уточнити]</p><p>[контакт уточнити]</p>
+<p>Демо-версія. Фото ілюстративні. <a href="credits.html">Автори фото</a></p></footer>
+<div class="view" hidden><div class="card" role="dialog" aria-modal="true" aria-labelledby="vn">
+<button class="x" type="button" aria-label="Закрити">×</button><img alt="">
+<div class="info"><h3 id="vn"></h3><small></small><b></b></div></div></div>
+<script src="view.js"></script>
+<script>
+var links = [].slice.call(document.querySelectorAll('.cats a'));
+function mark() {
+  var n = 0; links.forEach(function (a, i) { if (document.querySelector(a.hash).getBoundingClientRect().top <= 110) n = i; });
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) n = links.length - 1;
+  links.forEach(function (a, i) { a.classList.toggle('on', i === n); });
+}
+addEventListener('scroll', mark, { passive: true }); mark();
+</script>
+</body>
+</html>

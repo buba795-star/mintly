@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Maemo — меню (демо)</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="plum.css">
+<style>:root{}</style>
+</head>
+<body class="grid">
+<header class="top"><h1>Maemo</h1><p>Кафе-простір на три зали</p><div class="actions"><a class="btn btn--line" href="#menu">Дивитись меню</a></div></header><div class="topwrap"><div class="show"><img class="heroimg" src="img/croissant.webp" alt=""></div></div>
+<nav class="cats"><a href="#c0">Випічка</a><a href="#c1">Кухня</a><a href="#c2">Кава</a></nav>
+<main><div class="tiles" id="menu"><h2>Меню</h2><a href="#c0"><img src="img/croissant.webp" alt=""><span>Випічка</span></a><a href="#c1"><img src="img/sandwich.webp" alt=""><span>Кухня</span></a><a href="#c2"><img src="img/espresso.webp" alt=""><span>Кава</span></a></div><section class="cat" id="c0"><h2>Випічка</h2><ul><li class="item" tabindex="0" role="button"><img src="img/croissant.webp" alt="" loading="lazy"><div><h3>Круасани</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/cakeslice.webp" alt="" loading="lazy"><div><h3>Торти</h3><small></small><b>[ціну уточнити]</b></div></li></ul><a class="next" href="#c1"><span>Далі: Кухня</span><span>→</span></a></section><section class="cat" id="c1"><h2>Кухня</h2><ul><li class="item" tabindex="0" role="button"><img src="img/sandwich.webp" alt="" loading="lazy"><div><h3>Сендвічі</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/toast.webp" alt="" loading="lazy"><div><h3>Тости</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/oatmeal.webp" alt="" loading="lazy"><div><h3>Вівсянка з сиром та шпинатом</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/deruny.webp" alt="" loading="lazy"><div><h3>Деруни</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/hummus.webp" alt="" loading="lazy"><div><h3>Хумус</h3><small></small><b>[ціну уточнити]</b></div></li></ul><a class="next" href="#c2"><span>Далі: Кава</span><span>→</span></a></section><section class="cat" id="c2"><h2>Кава</h2><ul><li class="item" tabindex="0" role="button"><img src="img/espresso.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Еспресо</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/americano.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Американо</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/cappuccino.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Капучино</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/latte.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Лате</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/flatwhite.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Флет вайт</h3><small></small><b>[ціну уточнити]</b></div></li><li class="item" tabindex="0" role="button"><img src="img/cocoa.webp" alt="" loading="lazy"><div><i class="tag">приклад</i><h3>Какао</h3><small></small><b>[ціну уточнити]</b></div></li></ul></section></main>
+<footer class="foot"><p>вул. Сергія Єфремова, 22<br>8:00–21:00</p><p>[контакт уточнити]</p>
+<p>Демо-версія. Фото ілюстративні. Позиції з позначкою «приклад» замінимо на ваші. <a href="credits.html">Автори фото</a></p></footer>
+<div class="view" hidden><div class="card" role="dialog" aria-modal="true" aria-labelledby="vn">
+<button class="x" type="button" aria-label="Закрити">×</button><img alt="">
+<div class="info"><h3 id="vn"></h3><small></small><b></b></div></div></div>
+<script src="view.js"></script>
+<script>
+var links = [].slice.call(document.querySelectorAll('.cats a'));
+function mark() {
+  var n = 0; links.forEach(function (a, i) { if (document.querySelector(a.hash).getBoundingClientRect().top <= 110) n = i; });
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) n = links.length - 1;
+  links.forEach(function (a, i) { a.classList.toggle('on', i === n); });
+}
+addEventListener('scroll', mark, { passive: true }); mark();
+</script>
+</body>
+</html>

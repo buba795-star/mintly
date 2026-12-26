@@ -1,0 +1,18 @@
+/* Кремова кав'ярня: теплий фон, темні вкладки, рівний список з фото, прямі кути */
+:root {
+  --bg:#F3ECE2; --bg-image:none; --card:#FCF9F4; --text:#211A15; --muted:#7C6A59; --accent:#2A201A; --on-accent:#FBF6EE; --heading:#211A15; --price:#7A4E30;
+  --font-body:'Manrope', sans-serif; --title:600 48px/1.05 'Playfair Display', serif; --title-space:.08em; --title-case:uppercase;
+  --h2:600 28px/1.1 'Playfair Display', serif; --h2-case:none; --h2-space:0; --h2-align:left; --h3:600 17px/1.25 'Playfair Display', serif;
+  --radius:0; --radius-btn:0; --shadow:0 6px 18px rgba(75,50,30,.09); --shadow-btn:none; --line:1px solid #E0D4C4;
+  --hero-bg:#211A15; --hero-text:#F6EFE5; --hero-line:6px solid #A87B55; --top-align:center; --top-justify:center;
+  --btn-bg:#F6EFE5; --btn-text:#211A15; --nav-bg:#F3ECE2; --chip-border:1px solid #D3C3AF;
+  --gap:10px; --list-bg:transparent; --list-top:0 solid transparent; --card-border:0 solid transparent; --photo:96px;
+  --foot-bg:#211A15; --foot-text:#F6EFE5;
+}
+.heroimg { display:block; width:100%; max-width:640px; height:230px; margin:0 auto; object-fit:cover; }
+.cats { justify-content:safe center; }
+.item div { display:grid; grid-template-columns:1fr auto; column-gap:10px; align-content:center; padding:10px 14px; }
+.item h3, .item small { grid-column:1; }
+.item b { grid-column:2; grid-row:1 / span 2; align-self:center; margin:0; padding:0; font-size:16px; white-space:nowrap; }
+.item img { height:var(--photo); }
+.cakes .box .txt { display:block; }

@@ -1,0 +1,11 @@
+/* Темний кавовий: темний фон, золото, класичні засічки */
+:root {
+  --bg:#17100C; --bg-image:none; --card:#241914; --text:#F2E6D8; --muted:#B29C88; --accent:#C9975A; --on-accent:#17100C; --heading:#C9975A; --price:#E3B478;
+  --font-body:'Manrope', sans-serif; --title:700 42px/1.1 'Playfair Display', serif; --title-space:.04em; --title-case:none;
+  --h2:600 28px/1.1 'Playfair Display', serif; --h2-case:none; --h2-space:.02em; --h2-align:left; --h3:600 17px/1.3 'Playfair Display', serif;
+  --radius:0; --radius-btn:0; --shadow:0 10px 24px rgba(0,0,0,.45); --shadow-btn:none; --line:1px solid rgba(201,151,90,.35);
+  --hero-bg:radial-gradient(circle at 50% -20%, #5A3B26, #17100C 72%); --hero-text:#F2E6D8; --hero-line:1px solid #C9975A; --top-align:center; --top-justify:center;
+  --btn-bg:#C9975A; --btn-text:#17100C; --nav-bg:#17100C; --chip-border:1px solid rgba(201,151,90,.5);
+  --gap:8px; --list-bg:transparent; --list-top:0 solid transparent; --card-border:1px solid rgba(201,151,90,.2); --photo:112px;
+  --foot-bg:#0D0907; --foot-text:#E3B478;
+}

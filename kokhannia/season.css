@@ -1,0 +1,12 @@
+/* Сезон: бордовий і кремовий, святкові та кондитерські (ідея Aurora з references) */
+:root {
+  --bg:#F6EBDD; --bg-image:linear-gradient(transparent, transparent); --card:#FFF9F0; --text:#3A1516; --muted:#7D5650; --accent:#6E1F22; --on-accent:#FFF6E8; --heading:#6E1F22; --price:#8A2A2E;
+  --font-body:'Manrope', sans-serif; --title:700 46px/1.05 'Caveat', cursive; --title-space:0; --title-case:none;
+  --h2:700 38px/1 'Caveat', cursive; --h2-case:none; --h2-space:0; --h2-align:center; --h3:700 17px/1.3 'Playfair Display', serif;
+  --radius:0; --radius-btn:0; --shadow:none; --shadow-btn:none; --line:2px solid #6E1F22;
+  --hero-bg:repeating-linear-gradient(135deg, #6E1F22 0 14px, #62191C 14px 28px); --hero-text:#FFF6E8; --hero-line:8px double #F6EBDD; --top-align:center; --top-justify:center;
+  --btn-bg:#F1D9A6; --btn-text:#3A1516; --nav-bg:#F6EBDD; --chip-border:2px solid #C9A59B;
+  --gap:12px; --list-bg:transparent; --list-top:0 solid transparent; --card-border:1px solid #D9BBA8; --photo:112px;
+  --foot-bg:#3A1516; --foot-text:#F6EBDD;
+}
+.cat:nth-of-type(even) h2 { color:#3E5070; }
