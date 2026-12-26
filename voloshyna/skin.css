@@ -1,0 +1,30 @@
+:root { --bg:#eef0e8; --outer:#39443a; --text:#273127; --muted:#6d776b; --card:#fbfbf7; --line:#c3cbbd; --accent:#8e1f45; --on-accent:#fdf6f2; --price:#8e1f45; --head:'Playfair Display', serif; --foot:#39443a; --foot-text:#eef0e8; }
+.hero { padding:28px 22px 38px; }
+.brand { font:italic 500 30px/1 'Playfair Display', serif; }
+.over { margin-top:6px; font-size:11px; letter-spacing:.5em; text-transform:uppercase; color:var(--muted); }
+.frame { position:relative; margin:30px 14px 30px; }
+.frame::before { content:""; position:absolute; inset:-12px 12px 12px -12px; border:1px solid var(--accent); }
+.frame img { position:relative; display:block; width:100%; aspect-ratio:4/5; object-fit:cover; }
+.hero h1 { font:500 34px/1.18 'Playfair Display', serif; }
+.hero h1 em { color:var(--accent); }
+.hero-go { background:transparent; color:var(--accent); border-width:1px; }
+.sec { padding-top:48px; }
+.sec h2 { text-align:center; font:500 italic 36px/1.1 'Playfair Display', serif; }
+.sec h2::after { content:""; display:block; width:46px; margin:12px auto 0; border-bottom:1px solid var(--accent); }
+.kicker { text-align:center; font:400 11px/1.6 Manrope, sans-serif; letter-spacing:.4em; text-transform:uppercase; }
+.v-wide ul { gap:28px; }
+.v-wide li { background:none; }
+.v-wide li:nth-child(odd) { margin-right:30px; }
+.v-wide li:nth-child(even) { margin-left:30px; }
+.v-wide img { aspect-ratio:4/5; }
+.v-wide li > div { padding:12px 2px 0; }
+.v-wide h3 { font:500 21px/1.2 'Playfair Display', serif; }
+.v-grid li { background:none; text-align:center; }
+.v-grid li > div { align-items:center; }
+.v-grid img { border-radius:999px; }
+.v-board ul { padding:8px 20px; background:var(--card); border:1px solid var(--line); }
+.order { margin-top:50px; background:#8e1f45; color:#fdf6f2; text-align:center; }
+.order img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; }
+.order div { padding:24px 20px 28px; }
+.order h2 { font:italic 500 30px/1.15 'Playfair Display', serif; margin-bottom:8px; }
+.order .btn { margin-top:16px; background:#fdf6f2; border-color:#fdf6f2; color:#8e1f45; }

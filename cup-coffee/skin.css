@@ -1,0 +1,11 @@
+:root { --bg:#0d0e10; --outer:#000; --text:#f3f4f6; --muted:#9aa0aa; --card:#17191d; --line:#2c3036; --accent:#1f5bff; --on-accent:#fff; --price:#7fa5ff; --head:Manrope, sans-serif; --foot:#e5231b; --foot-text:#fff; }
+.hero { padding-top:34px; background:radial-gradient(ellipse at 50% 0%, #15285f 0, #0d0e10 70%); }
+.neon { margin:0 4px; padding:22px 8px 18px; border:3px solid #3d74ff; box-shadow:0 0 18px #1f5bff, inset 0 0 18px rgba(31,91,255,.55); }
+.neon em { display:block; font:800 italic 74px/.9 Manrope, sans-serif; color:#ff2d24; text-shadow:0 0 22px rgba(255,45,36,.7); letter-spacing:-.02em; }
+.neon span { display:block; margin-top:4px; font:700 22px/1 Manrope, sans-serif; letter-spacing:.62em; padding-left:.62em; }
+.hero p { margin-top:20px; color:#c9d4f5; }
+.kicker { color:#ff6a3d; }
+.v-rail li { border-bottom:4px solid #e5231b; }
+.v-board ul { padding:8px 16px; background:#f7f8fa; color:#101114; border:3px solid #3d74ff; box-shadow:0 0 16px rgba(31,91,255,.6); --line:#c5c9d2; --price:#d8160f; --muted:#5d636e; }
+.sec h2 { text-transform:uppercase; font-weight:800; }
+.sec h2 span { border-bottom:4px solid #e5231b; }

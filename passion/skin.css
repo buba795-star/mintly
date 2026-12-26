@@ -1,0 +1,14 @@
+:root { --bg:#14291f; --outer:#0a140f; --text:#f2e6cf; --muted:#b4a686; --card:#1d382b; --line:#7d6a3f; --accent:#d3ab5c; --on-accent:#1b1208; --price:#e6c47c; --head:'Playfair Display', serif; --foot:#4d131b; --foot-text:#f2e6cf; }
+.hero { padding:18px 14px 34px; background:#4d131b radial-gradient(circle, rgba(211,171,92,.16) 1.5px, transparent 2px) 0 0/22px 22px; }
+.ornate { padding:26px 16px 24px; border:2px solid var(--accent); outline:1px solid var(--accent); outline-offset:6px; margin:6px; background:#4d131b; }
+.over { font-size:11px; letter-spacing:.55em; text-transform:uppercase; color:var(--accent); }
+.hero h1 { font:italic 500 74px/1.05 'Playfair Display', serif; color:#f7e7c2; }
+.ornate span { display:block; font-size:26px; color:var(--accent); }
+.oval { width:80%; margin:14px auto 18px; padding:8px; border:2px solid var(--accent); border-radius:50%; }
+.oval img { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:50%; }
+.sec h2 { text-align:center; font:italic 500 36px/1.1 'Playfair Display', serif; color:#f7e7c2; }
+.sec h2 span::before { content:"❦ "; color:var(--accent); font-size:20px; }
+.sec h2 span::after { content:" ❦"; color:var(--accent); font-size:20px; }
+.v-board ul { padding:10px 20px; border:2px solid var(--line); outline:1px solid var(--line); outline-offset:5px; margin:6px; }
+.v-board h3 { font:500 19px/1.25 'Playfair Display', serif; }
+.v-grid li, .v-wide li { border:1px solid var(--line); padding:6px; }

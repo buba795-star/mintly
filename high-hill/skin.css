@@ -1,0 +1,15 @@
+:root { --bg:#f4ecdd; --outer:#3a0a0d; --text:#2a1412; --muted:#80645a; --card:#fffaf0; --line:#c9b49d; --accent:#9d1622; --on-accent:#fdf3e1; --price:#9d1622; --head:'Playfair Display', serif; --foot:#9d1622; --foot-text:#fdf3e1; }
+.hero { min-height:min(88vh, 700px); display:flex; flex-direction:column; justify-content:center; align-items:center; background:linear-gradient(rgba(70,8,14,.62), rgba(70,8,14,.82)), var(--bg-photo) center/cover; color:#fdf3e1; }
+.badge { width:100%; max-width:340px; padding:30px 14px 26px; background:#9d1622; border:1px solid #fdf3e1; outline:6px solid #9d1622; }
+.badge svg { display:block; width:120px; margin:0 auto 14px; }
+.badge h1 { font:700 46px/1 'Playfair Display', serif; letter-spacing:.06em; }
+.badge p { margin-top:12px; font-size:12px; letter-spacing:.22em; text-transform:uppercase; }
+.hero-go { background:#fdf3e1; border-color:#fdf3e1; color:#9d1622; }
+.sec h2 { text-align:center; color:#9d1622; font-size:34px; }
+.kicker { text-align:center; font-size:22px; }
+.v-rows li { border:1px solid #e3d3bd; grid-template-columns:118px 1fr; }
+.v-rows h3 { font:700 18px/1.2 'Playfair Display', serif; }
+.v-board ul { border-top:2px solid #9d1622; border-bottom:2px solid #9d1622; padding:8px 0; }
+.v-menu-red { margin:36px -14px 0; padding:34px 22px 30px; background:#9d1622; color:#fdf3e1; --muted:#f0cfc0; --line:rgba(253,243,225,.45); --price:#fdf3e1; }
+.v-menu-red h2 { color:#fdf3e1; }
+.note { text-align:center; }

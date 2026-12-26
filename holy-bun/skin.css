@@ -1,0 +1,12 @@
+:root { --bg:#2e1d16; --outer:#170e0a; --text:#f8ead2; --muted:#bfa58a; --card:#3d2820; --line:#6b4b3b; --accent:#e9b557; --on-accent:#2e1d16; --price:#e9b557; --head:'Playfair Display', serif; --foot:#e9b557; --foot-text:#2e1d16; }
+.hero { min-height:min(86vh, 700px); display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start; text-align:left; padding:24px 22px 40px; background:linear-gradient(rgba(30,17,11,.15) 20%, rgba(46,29,22,.97) 82%), var(--bg-photo) center/cover; }
+.logo { font:800 62px/1 Manrope, sans-serif; letter-spacing:-.06em; color:#e9b557; }
+.hero h1 { margin-top:10px; font:500 32px/1.2 'Playfair Display', serif; }
+.sec h2 { font-size:30px; }
+.v-rail li { flex-basis:72%; }
+.v-rail img { aspect-ratio:1; }
+.v-rail h3 { font:700 18px/1.25 'Playfair Display', serif; }
+.v-paper { margin-top:36px; padding:22px 18px 18px; background:#efe0c3; color:#2e1d16; --muted:#7d634b; --line:#b9a07c; --price:#8a4a12; box-shadow:inset 0 0 40px rgba(120,80,30,.28); }
+.v-paper h2 { font-size:25px; text-align:center; border-bottom:3px double #8a6a45; padding-bottom:10px; margin-bottom:8px; }
+.v-paper .kicker { text-align:center; color:#8a4a12; }
+.v-paper + .v-paper { margin-top:0; padding-top:6px; }

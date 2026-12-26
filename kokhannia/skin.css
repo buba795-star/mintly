@@ -1,0 +1,14 @@
+:root { --bg:#fff0f3; --outer:#7a1632; --text:#541224; --muted:#9b6273; --card:#fff; --line:#efc3cf; --accent:#c81d4e; --on-accent:#fff; --price:#c81d4e; --head:'Playfair Display', serif; --foot:#7a1632; --foot-text:#ffe4ea; }
+.hero { padding-top:34px; background:linear-gradient(#ffd3de, #fff0f3); }
+.over { font-size:12px; letter-spacing:.45em; text-transform:uppercase; }
+.hero h1 { font:700 76px/1.1 Caveat, cursive; color:var(--accent); }
+.arch { width:78%; margin:12px auto 20px; padding:8px; border:2px solid var(--accent); border-radius:999px 999px 0 0; }
+.arch img { display:block; width:100%; aspect-ratio:3/4; object-fit:cover; border-radius:999px 999px 0 0; }
+.hearts i { position:absolute; bottom:-30px; left:calc(var(--n) * 8.6% + 2%); font-style:normal; font-size:18px; color:#e8577e; animation:rise 10s linear infinite; animation-delay:calc(var(--n) * -2.3s); }
+.hearts i:nth-child(odd) { font-size:28px; animation-duration:13s; opacity:.6; }
+@keyframes rise { to { transform:translateY(-105vh) rotate(25deg); opacity:0; } }
+.sec h2 { text-align:center; font-style:italic; font-size:32px; }
+.sec h2 span::before, .sec h2 span::after { content:"♥"; margin:0 10px; font-size:16px; vertical-align:middle; color:#e8577e; }
+.kicker { text-align:center; font-size:22px; }
+.v-rail li, .v-grid li, .v-wide li, .v-rows li { border:1px solid var(--line); box-shadow:0 8px 20px rgba(200,29,78,.1); }
+.v-board ul { padding:8px 18px; background:#fff; border:2px solid var(--accent); outline:5px solid #fff; }
