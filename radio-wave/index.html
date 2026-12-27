@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>РадіоХвиля · меню</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800;900&family=Manrope:wght@500;700&display=swap"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;overflow-x:hidden}img{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer}[hidden]{display:none!important}
+:root{--o:#F2621C;--c:#F4EEE2;--br:#3B2D24;--ink:#1F1712}
+body{background:var(--o);color:var(--ink);font:16px/1.5 Manrope,sans-serif}
+header{max-width:1100px;margin:0 auto;padding:34px 18px 0;position:relative;min-height:330px;overflow-x:clip}
+.kick{margin:0;color:#fff;font-weight:700;letter-spacing:.06em}
+h1{margin:10px 0 0;font:900 clamp(48px,13vw,156px)/.92 Unbounded,sans-serif;color:var(--c);text-transform:uppercase;letter-spacing:-.02em;position:relative;z-index:2;text-shadow:5px 5px 0 var(--br)}
+.deck{position:absolute;right:-70px;bottom:-40px;width:270px;height:270px}
+.disc{width:100%;height:100%;border-radius:50%;animation:spin 7s linear infinite;display:flex;align-items:center;justify-content:center;
+ background:radial-gradient(circle,transparent 0 62px,#17120f 63px),repeating-radial-gradient(circle,#17120f 0 3px,#33291f 3px 4px)}
+.disc i{width:126px;height:126px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center;text-align:center;font:800 13px/1.35 Unbounded;font-style:normal;text-transform:uppercase}
+.arm{position:absolute;top:0;right:86px;width:8px;height:120px;background:var(--c);border-radius:4px;transform:rotate(34deg);box-shadow:3px 3px 0 rgba(0,0,0,.25)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.radio{max-width:860px;margin:60px auto 0;background:var(--br);border-radius:36px 36px 14px 14px;padding:18px 14px;position:relative;z-index:3;box-shadow:0 26px 50px -18px rgba(0,0,0,.55)}
+.tuner{position:relative;height:98px;border-radius:18px;background:var(--c);margin-bottom:14px;
+ background-image:repeating-linear-gradient(90deg,#9a8b76 0 1px,transparent 1px 2.5%);background-size:100% 14px;background-repeat:no-repeat;background-position:0 100%}
+.tuner button{position:absolute;top:10px;transform:translateX(-50%);background:none;border:0;padding:4px 2px;line-height:1.2;text-align:center;opacity:.55}
+.tuner button b{display:block;font:800 16px Unbounded}.tuner button span{font-size:12px;font-weight:700}
+.tuner button[aria-selected=true]{opacity:1;color:var(--o)}
+.needle{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:var(--o);transition:left .7s cubic-bezier(.3,1.5,.5,1);border-radius:3px}
+.screen{background:var(--c);border-radius:18px;padding:16px 16px 10px;min-height:420px;display:flex;flex-direction:column}
+.eq{display:flex;gap:3px;align-items:flex-end;height:26px}
+.eq i{flex:1;background:var(--o);height:30%;animation:eq 1s ease-in-out infinite alternate}
+.eq i:nth-child(3n){animation-duration:.6s}.eq i:nth-child(4n){animation-delay:-.4s}.eq i:nth-child(5n){animation-duration:1.4s}.eq i:nth-child(7n){animation-delay:-.8s}
+@keyframes eq{to{height:100%}}
+.list{animation:tune .45s}
+@keyframes tune{0%{opacity:0;filter:blur(7px);transform:skewX(8deg)}}
+h2{font:800 30px/1.1 Unbounded;margin:14px 0 6px;text-transform:uppercase}
+ol{list-style:none;margin:0;padding:0}
+.list li button{display:grid;grid-template-columns:38px 1fr auto;gap:8px;align-items:center;width:100%;background:none;border:0;border-bottom:2px dotted #b9a992;padding:14px 4px;text-align:left;font-weight:700;font-size:18px;transition:background .15s,color .15s}
+.list li i{font:700 12px Unbounded;font-style:normal;color:var(--o)}
+.list li b{font:800 19px Unbounded}
+.list li button:hover,.list li button:focus-visible{background:var(--br);color:var(--c)}
+.note{margin:10px 0 0;font-size:14px;color:#6d5f4f}
+.knobs{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:14px;font-size:13px;color:#6d5f4f}
+.knobs button{width:54px;height:54px;border-radius:50%;border:0;background:var(--br);color:var(--c);box-shadow:inset 0 0 0 5px rgba(255,255,255,.12),0 4px 8px rgba(0,0,0,.3)}
+.knobs button:active{transform:scale(.93)}
+.grille{height:70px;margin-top:14px;border-radius:10px;background:radial-gradient(circle,#15100c 0 3px,transparent 4px) 0 0/14px 14px}
+.air{text-align:center;color:var(--c);padding:54px 16px 30px}
+.air h2{font-size:clamp(24px,6vw,44px)}.air em{font-style:normal;color:var(--ink);font-size:1.25em;white-space:nowrap}
+.air a{display:inline-block;margin:5px;padding:11px 26px;border-radius:40px;background:var(--c);color:var(--ink);font-weight:700;text-decoration:none}
+footer{background:var(--br);color:#d8ccba;text-align:center;font-size:13px;padding:20px 16px}footer a{color:#fff}
+.sleeve{position:fixed;inset:0;z-index:20;background:rgba(31,23,18,.8);display:flex;align-items:center;justify-content:center;padding:18px}
+.env{position:relative;width:min(300px,78vw);margin-bottom:60px}
+.cover{position:relative;background:var(--c);z-index:2;padding:12px;box-shadow:0 16px 40px rgba(0,0,0,.5);animation:in .4s}
+.cover img{width:100%;aspect-ratio:1;object-fit:cover}
+.cover p{margin:10px 0 2px;display:flex;justify-content:space-between;gap:8px;font:800 17px/1.25 Unbounded}.cover b{white-space:nowrap;color:var(--o)}
+.lp{position:absolute;left:8%;top:0;width:84%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--o) 0 17%,transparent 17.5%),repeating-radial-gradient(circle,#111 0 3px,#2c241d 3px 4px);
+ animation:out .7s .25s both cubic-bezier(.2,1.2,.4,1),spin 4s linear .95s infinite}
+@keyframes out{from{top:8%}to{top:-34%}}
+@keyframes in{from{opacity:0;transform:scale(.85)}}
+.env>button{position:absolute;z-index:3;left:calc(50% - 24px);bottom:-66px;width:48px;height:48px;border-radius:50%;border:0;background:var(--c);font-size:24px}
+@media(min-width:900px){header{overflow:visible}.deck{width:420px;height:420px;right:20px;bottom:-90px}.radio{padding:24px}}
+@media(max-width:420px){.tuner button b{font-size:12px}.tuner button span{font-size:10px}h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style></head><body>
+<header>
+ <p class="kick">міська кав’ярня · Мечникова, 7</p>
+ <h1>Радіо<br>хвиля</h1>
+ <div class="deck"><div class="disc"><i>кава<br>на хвилі<br>80-х</i></div><div class="arm"></div></div>
+</header>
+<div class="radio">
+ <div class="tuner" role="tablist" aria-label="Розділи меню"><div class="needle"></div><button type="button" role="tab" data-k="0" style="left:16.7%"><b>85.0</b><span>Чорна</span></button><button type="button" role="tab" data-k="1" style="left:33.3%"><b>90.0</b><span>Біла</span></button><button type="button" role="tab" data-k="2" style="left:50.0%"><b>95.0</b><span>Напої</span></button><button type="button" role="tab" data-k="3" style="left:83.3%"><b>105.0</b><span>Смаколики</span></button></div>
+ <div class="screen"><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><section class="list" data-k="0" ><h2>Чорна</h2><ol><li><button data-n="Еспресо" data-p="" data-i="img/espresso.webp"><i>A1</i><span>Еспресо</span><b></b></button></li><li><button data-n="Американо" data-p="85" data-i="img/americano.webp"><i>A2</i><span>Американо</span><b>85</b></button></li><li><button data-n="Фільтр" data-p="85" data-i="img/filter.webp"><i>A3</i><span>Фільтр</span><b>85</b></button></li><li><button data-n="V-60" data-p="85" data-i="img/v60.webp"><i>A4</i><span>V-60</span><b>85</b></button></li></ol></section><section class="list" data-k="1" hidden><h2>Біла</h2><ol><li><button data-n="Капучино" data-p="85" data-i="img/cappuccino.webp"><i>B1</i><span>Капучино</span><b>85</b></button></li><li><button data-n="Латте" data-p="90" data-i="img/latte.webp"><i>B2</i><span>Латте</span><b>90</b></button></li><li><button data-n="Флет вайт" data-p="95" data-i="img/flatwhite.webp"><i>B3</i><span>Флет вайт</span><b>95</b></button></li><li><button data-n="Раф кава" data-p="95" data-i="img/raf.webp"><i>B4</i><span>Раф кава</span><b>95</b></button></li></ol><p class="note">Рослинне молоко Alpro</p></section><section class="list" data-k="2" hidden><h2>Напої</h2><ol><li><button data-n="Чай" data-p="80" data-i="img/tea.webp"><i>C1</i><span>Чай</span><b>80</b></button></li><li><button data-n="Маття" data-p="115" data-i="img/matcha.webp"><i>C2</i><span>Маття</span><b>115</b></button></li><li><button data-n="Какао" data-p="95" data-i="img/cocoa.webp"><i>C3</i><span>Какао</span><b>95</b></button></li><li><button data-n="Ягідний чай" data-p="110" data-i="img/mulled.webp"><i>C4</i><span>Ягідний чай</span><b>110</b></button></li></ol></section><section class="list" data-k="3" hidden><h2>Смаколики</h2><ol><li><button data-n="Полуничний тірамісу" data-p="" data-i="img/tiramisu.webp"><i>D1</i><span>Полуничний тірамісу</span><b></b></button></li><li><button data-n="Профітролі" data-p="" data-i="img/profit.webp"><i>D2</i><span>Профітролі</span><b></b></button></li><li><button data-n="Випічка з вітрини" data-p="" data-i="img/pie.webp"><i>D3</i><span>Випічка з вітрини</span><b></b></button></li></ol></section>
+  <div class="knobs"><button type="button" data-step="-1" aria-label="Попередня станція">◀</button><span>крутіть станції</span><button type="button" data-step="1" aria-label="Наступна станція">▶</button></div></div>
+ <div class="grille" aria-hidden="true"></div>
+</div>
+<section class="air"><h2>Щодня в ефірі<br><em>08:00 – 20:00</em></h2><p>Кава, смаколики та вініл. Мечникова, 7.</p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Радіохвиля+Мечникова+7+Дніпро">Маршрут</a><a href="https://www.instagram.com/radiowave_coffee/">Instagram</a></p></section>
+<footer>Демо-версія. Напої та ціни з фото меню на Google Картах (травень 2026). Фото ілюстративні. <a href="credits.html">Автори фото</a></footer>
+<div class="sleeve" hidden><div class="env" role="dialog" aria-modal="true"><div class="lp"></div><div class="cover"><img alt=""><p><span></span><b></b></p></div><button type="button" aria-label="Закрити">×</button></div></div><script>
+const tabs=[...document.querySelectorAll('[role=tab]')],lists=[...document.querySelectorAll('.list')],needle=document.querySelector('.needle'),v=document.querySelector('.sleeve');
+let cur=0;
+function tune(k){cur=(k+tabs.length)%tabs.length;tabs.forEach((t,i)=>t.setAttribute('aria-selected',i===cur));lists.forEach((l,i)=>l.hidden=i!==cur);needle.style.left=tabs[cur].style.left}
+tune(0);
+let x0=null;const scr=document.querySelector('.screen');
+scr.addEventListener('touchstart',ev=>x0=ev.touches[0].clientX,{passive:true});
+scr.addEventListener('touchend',ev=>{const d=ev.changedTouches[0].clientX-x0;if(Math.abs(d)>60)tune(cur+(d<0?1:-1))});
+document.addEventListener('click',ev=>{const t=ev.target.closest('[role=tab]'),s=ev.target.closest('[data-step]'),b=ev.target.closest('[data-n]');
+ if(t)tune(+t.dataset.k);else if(s)tune(cur+ +s.dataset.step);
+ else if(b){const i=v.querySelector('img');i.src=b.dataset.i;i.alt=b.dataset.n;v.querySelector('span').textContent=b.dataset.n;v.querySelector('p b').textContent=b.dataset.p?b.dataset.p+' грн':'';v.hidden=false;v.querySelector('.env>button').focus()}
+ else if(ev.target===v||ev.target.closest('.env>button'))v.hidden=true});
+addEventListener('keydown',ev=>{if(ev.key==='Escape')v.hidden=true;if(v.hidden&&ev.key==='ArrowRight')tune(cur+1);if(v.hidden&&ev.key==='ArrowLeft')tune(cur-1)});</script></body></html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Kamila Studio · торти на замовлення</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;600&display=swap"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;overflow-x:hidden}img{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer}[hidden]{display:none!important}
+:root{--wine:#6E1423;--cream:#F7EFE6;--ink:#2A1A17;--sage:#4C5637}
+body{background:var(--cream);color:var(--ink);font:16px/1.6 Montserrat,sans-serif}
+header{display:flex;flex-direction:column;justify-content:center;padding:56px 22px 84px;background:var(--wine);color:var(--cream);border-radius:0 0 50% 50%/0 0 60px 60px;text-align:center}
+.logo{font:600 24px 'Cormorant Garamond';margin:0 0 30px;letter-spacing:.2em;text-transform:uppercase}.logo i{text-transform:none;letter-spacing:0;font-size:1.3em}
+h1{font:500 clamp(46px,11vw,120px)/.98 'Cormorant Garamond';margin:0}h1 em{color:#F0B9A8}
+.lead{max-width:460px;margin:24px auto;opacity:.9}
+.go{align-self:center;background:var(--cream);color:var(--wine);text-decoration:none;padding:15px 34px;border-radius:40px;font-weight:600}
+h2{font:600 clamp(34px,7vw,58px)/1.05 'Cormorant Garamond';margin:0 0 10px}
+h2 small{display:block;font:600 12px Montserrat;letter-spacing:.3em;text-transform:uppercase;color:var(--wine)}
+section{max-width:1060px;margin:0 auto;padding:60px 18px;scroll-margin-top:0}
+.atelier{display:grid;gap:26px}
+.stage{position:sticky;top:0;z-index:3;background:var(--cream);text-align:center;padding:6px 0;align-self:start}
+#cake{width:100%;max-height:38vh}
+#cake .side,#cake .top,#cake .berries,#cake .trim,#word{transition:fill .5s,stroke .5s}
+#word{font:italic 600 27px 'Cormorant Garamond',serif}
+.flame{transform-origin:160px 62px;animation:fl .7s ease-in-out infinite alternate}@keyframes fl{to{transform:scale(1.18,.9) rotate(4deg)}}
+.hint{margin:0;font-size:12px;opacity:.6}
+form{background:#fff;border-radius:26px;padding:24px 18px;box-shadow:0 20px 50px -30px rgba(110,20,35,.6)}
+form h2{font-size:34px}
+fieldset{border:0;padding:0;margin:0 0 18px;display:flex;gap:8px;flex-wrap:wrap}legend{font-weight:600;margin-bottom:8px;padding:0}
+fieldset label{position:relative}fieldset input{position:absolute;opacity:0}
+fieldset span{display:block;border:2px solid var(--wine);border-radius:40px;padding:8px 18px;cursor:pointer}
+fieldset input:checked+span{background:var(--wine);color:#fff}
+fieldset input:focus-visible+span{outline:3px solid #F0B9A8}
+.sw span{width:46px;height:46px;padding:0;background:var(--a)!important;border-color:#fff;box-shadow:0 0 0 1px #cbb}
+.sw input:checked+span{box-shadow:0 0 0 3px var(--wine)}
+.kg,.txt{display:block;font-weight:600;margin-bottom:16px}
+input[type=range]{width:100%;accent-color:var(--wine)}
+.txt input{display:block;width:100%;margin-top:6px;border:0;border-bottom:2px solid #d9c7bd;padding:8px 2px;font:16px Montserrat;background:none;color:var(--ink)}
+.txt input:focus{outline:0;border-color:var(--wine)}
+#copy,.dm{display:block;width:100%;text-align:center;border-radius:40px;padding:14px;font-weight:600;border:2px solid var(--wine);text-decoration:none}
+#copy{background:var(--wine);color:#fff;margin-bottom:10px}.dm{color:var(--wine)}
+#out{white-space:pre-line;font-size:14px;margin:12px 0 0;color:var(--sage)}
+.jars{text-align:center}.jars>div{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+figure{margin:0}figure svg{width:100%;max-width:190px;margin:0 auto;display:block;transition:transform .4s}figure:hover svg{transform:rotate(-6deg) translateY(-8px)}
+figcaption{font:600 clamp(18px,4.5vw,27px)/1.2 'Cormorant Garamond'}figcaption b{display:block;font:600 14px Montserrat;color:var(--wine)}
+.kutia{margin-top:26px;font-style:italic}
+.classes article{display:flex;align-items:stretch;background:var(--sage);color:var(--cream);margin:14px 0;border-radius:16px;
+ -webkit-mask:radial-gradient(circle 12px at right 128px top 0,#0000 98%,#000) top,radial-gradient(circle 12px at right 128px bottom 0,#0000 98%,#000) bottom;-webkit-mask-size:100% 51%;-webkit-mask-repeat:no-repeat}
+.classes article div{flex:1;padding:18px 20px;min-width:0}.classes h3{margin:0;font:600 28px/1.1 'Cormorant Garamond'}.classes article p{margin:6px 0 0;font-size:14px;opacity:.85}
+.classes a{width:128px;display:flex;align-items:center;justify-content:center;text-align:center;border-left:2px dashed rgba(247,239,230,.5);color:var(--cream);text-decoration:none;font-weight:600;font-size:14px;padding:8px}
+.party{text-align:center}.party p{max-width:520px;margin:0 auto 22px}
+.party a{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;padding:14px 30px;border-radius:40px;font-weight:600}
+footer{background:var(--ink);color:#d9c9bf;text-align:center;padding:34px 18px;font-size:14px}footer a{color:#fff}footer small{opacity:.7}
+@media(min-width:860px){.atelier{grid-template-columns:1.2fr 1fr;align-items:start}.stage{top:40px;background:none}#cake{max-height:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style></head><body>
+<header>
+ <p class="logo">Kamila <i>Studio</i></p>
+ <h1>Торт, який<br>ви <em>придумали</em></h1>
+ <p class="lead">Торти та бенто на замовлення, свята й майстер-класи. Проспект Олександра Поля, 68.</p>
+ <a class="go" href="#make">Зібрати свій торт</a>
+</header>
+<main>
+<section id="make" class="atelier">
+ <div class="stage">
+  <svg id="cake" viewBox="0 0 320 300" role="img" aria-label="Ескіз вашого торта">
+   <ellipse cx="160" cy="262" rx="140" ry="24" fill="#000" opacity=".12"/>
+   <ellipse cx="160" cy="250" rx="138" ry="26" fill="#d9c7a7"/>
+   <g id="body">
+    <path class="side" d="M50 130v104c0 18 49 30 110 30s110-12 110-30V130z"/>
+    <path d="M50 130v104c0 18 49 30 110 30V130z" fill="#fff" opacity=".12"/>
+    <path class="trim" d="M50 222q14 17 27 3 14 19 28 4 14 19 27 4 14 18 28 2 14 16 28-2 13 15 27-4 14 15 28-4 13 14 27-3" fill="none" stroke-width="7" stroke-linecap="round"/>
+    <ellipse class="top" cx="160" cy="130" rx="110" ry="32"/>
+    <path class="trim" d="M52 134q10 26 24 8 8 36 22 12 10 20 24 8" fill="none" stroke-width="9" stroke-linecap="round"/>
+    <g class="berries"><circle cx="100" cy="118" r="11"/><circle cx="120" cy="108" r="9"/><circle cx="218" cy="116" r="11"/><circle cx="200" cy="108" r="8"/><circle cx="232" cy="130" r="7"/></g>
+    <g><rect x="156" y="62" width="8" height="56" rx="3" fill="#f3e2b3"/><path class="flame" d="M160 40q11 12 0 22-11-10 0-22z" fill="#F29F3A"/></g>
+    <text id="word" x="160" y="190" text-anchor="middle">З любов’ю</text>
+   </g>
+  </svg>
+  <p class="hint">Ескіз. Дизайн узгодимо з вами.</p>
+ </div>
+ <form onsubmit="return false">
+  <h2>Ваше замовлення</h2>
+  <fieldset><legend>Формат</legend><label><input type="radio" name="f" value="Торт" checked><span>Торт від 1 кг</span></label><label><input type="radio" name="f" value="Бенто-тортик"><span>Бенто</span></label></fieldset>
+  <label class="kg">Вага: <b id="kgv">1,5 кг</b><input type="range" id="kg" min="1" max="6" step="0.5" value="1.5"></label>
+  <fieldset class="sw"><legend>Настрій</legend>
+   <label><input type="radio" name="c" value="бордовий" data-c="#7A1E30,#8d2a3d,#F5E9DC,#D6A14B" checked><span style="--a:#7A1E30"></span></label>
+   <label><input type="radio" name="c" value="оливковий" data-c="#59663F,#6c7a4e,#F1EAD5,#B23A48"><span style="--a:#59663F"></span></label>
+   <label><input type="radio" name="c" value="молочний" data-c="#F3E3CC,#FBF1E2,#B9838A,#8E2C3E"><span style="--a:#F3E3CC"></span></label>
+   <label><input type="radio" name="c" value="ніжно-рожевий" data-c="#E8AFAE,#F1C3C1,#FFF6EF,#9C3D54"><span style="--a:#E8AFAE"></span></label></fieldset>
+  <label class="txt">Напис на торті<input id="ins" maxlength="18" placeholder="З любов’ю"></label>
+  <label class="txt">На яку дату<input id="date" type="date"></label>
+  <button type="button" id="copy">Скопіювати замовлення</button>
+  <a class="dm" href="https://ig.me/m/kamila.studio.dnipro">Відкрити Direct</a>
+  <p id="out" aria-live="polite"></p>
+ </form>
+</section>
+
+<section class="jars"><h2><small>Новорічне</small>Салати в баночках</h2><p>250 грн за баночку</p>
+ <div><figure><svg viewBox="0 0 100 150" aria-hidden="true"><rect x="26" y="4" width="48" height="16" rx="3" fill="#b9b6ae"/><clipPath id="jE9C46A"><path d="M24 22h52q14 8 14 26v82q0 14-14 14H24q-14 0-14-14V48q0-18 14-26z"/></clipPath><g clip-path="url(#jE9C46A)"><rect width="100" height="150" fill="#E9C46A"/><path d="M0 68q25-8 50 0t50 0v36H0z" fill="#8BAA5B"/><path d="M0 104q25 8 50 0t50 0v46H0z" fill="#E76F51"/><rect x="16" y="30" width="7" height="108" rx="3" fill="#fff" opacity=".35"/></g><circle cx="50" cy="86" r="21" fill="#FBF6EF"/><text x="50" y="96" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="30" fill="#6E1423">K</text></svg><figcaption>Олів’є<b>250</b></figcaption></figure><figure><svg viewBox="0 0 100 150" aria-hidden="true"><rect x="26" y="4" width="48" height="16" rx="3" fill="#b9b6ae"/><clipPath id="j8E2C48"><path d="M24 22h52q14 8 14 26v82q0 14-14 14H24q-14 0-14-14V48q0-18 14-26z"/></clipPath><g clip-path="url(#j8E2C48)"><rect width="100" height="150" fill="#8E2C48"/><path d="M0 68q25-8 50 0t50 0v36H0z" fill="#F4E7D3"/><path d="M0 104q25 8 50 0t50 0v46H0z" fill="#C25B3A"/><rect x="16" y="30" width="7" height="108" rx="3" fill="#fff" opacity=".35"/></g><circle cx="50" cy="86" r="21" fill="#FBF6EF"/><text x="50" y="96" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="30" fill="#6E1423">K</text></svg><figcaption>Шуба<b>250</b></figcaption></figure><figure><svg viewBox="0 0 100 150" aria-hidden="true"><rect x="26" y="4" width="48" height="16" rx="3" fill="#b9b6ae"/><clipPath id="jF4D35E"><path d="M24 22h52q14 8 14 26v82q0 14-14 14H24q-14 0-14-14V48q0-18 14-26z"/></clipPath><g clip-path="url(#jF4D35E)"><rect width="100" height="150" fill="#F4D35E"/><path d="M0 68q25-8 50 0t50 0v36H0z" fill="#F7F0E3"/><path d="M0 104q25 8 50 0t50 0v46H0z" fill="#D9534F"/><rect x="16" y="30" width="7" height="108" rx="3" fill="#fff" opacity=".35"/></g><circle cx="50" cy="86" r="21" fill="#FBF6EF"/><text x="50" y="96" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="30" fill="#6E1423">K</text></svg><figcaption>Крабовий<b>250</b></figcaption></figure></div>
+ <p class="kutia">До Святвечора також є традиційна кутя в баночці.</p></section>
+
+<section class="classes"><h2><small>Навчаємо</small>Майстер-класи</h2>
+ <article><div><h3>Трайфли</h3><p>Збираємо багатошарові десерти власноруч</p></div><a href="https://ig.me/m/kamila.studio.dnipro">Записатися</a></article><article><div><h3>Пряничний будиночок</h3><p>Складаємо й розписуємо будиночок глазур’ю</p></div><a href="https://ig.me/m/kamila.studio.dnipro">Записатися</a></article><article><div><h3>Капкейки</h3><p>Печемо та прикрашаємо кремом</p></div><a href="https://ig.me/m/kamila.studio.dnipro">Записатися</a></article>
+ <p>Актуальні дати та вартість у Instagram студії.</p></section>
+
+<section class="party"><h2>Свято під ключ</h2><p>Дні народження за столом у студії, кейтеринг, дитячі свята та ігрові вечори. Ви приходите, а все вже готово.</p>
+ <a href="https://ig.me/m/kamila.studio.dnipro">Обговорити свято</a></section>
+</main>
+<footer><p>Kamila Studio · Дніпро, пр. Олександра Поля, 68</p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=пр.+Олександра+Поля+68+Дніпро">Маршрут</a> · <a href="https://www.instagram.com/kamila.studio.dnipro/">Instagram</a></p>
+<small>Демо-версія. Послуги та ціна салатів з постів Instagram студії (грудень 2026). Зображення намальовані для демо.</small></footer><script>
+const $=s=>document.querySelector(s),q=s=>[...document.querySelectorAll(s)];
+function draw(){
+ const f=$('[name=f]:checked').value,c=$('[name=c]:checked'),[a,b,t,d]=c.dataset.c.split(',');
+ $('#cake .side').style.fill=a;$('#cake .top').style.fill=b;q('#cake .trim').forEach(x=>x.style.stroke=t);$('#cake .berries').style.fill=d;
+ $('#word').style.fill=c.value==='молочний'?'#6E1423':'#FFF6EF';
+ const bento=f!=='Торт';$('.kg').hidden=bento;
+ const s=bento?.66:.86+(+$('#kg').value-1)*.028;$('#body').setAttribute('transform',`translate(${160*(1-s)} ${250*(1-s)}) scale(${s})`);
+ $('#word').textContent=$('#ins').value||'З любов’ю';$('#kgv').textContent=$('#kg').value.replace('.',',')+' кг'}
+document.querySelector('form').addEventListener('input',()=>{draw();$('#out').textContent=''});draw();
+$('#copy').addEventListener('click',async()=>{
+ const f=$('[name=f]:checked').value,d=$('#date').value;
+ const msg=['Доброго дня! Хочу замовити: '+f+(f==='Торт'?', '+$('#kgv').textContent:''),'Колір: '+$('[name=c]:checked').value,
+  $('#ins').value?'Напис: «'+$('#ins').value+'»':'',d?'Дата: '+d.split('-').reverse().join('.'):''].filter(Boolean).join('\n');
+ try{await navigator.clipboard.writeText(msg);$('#out').textContent='Скопійовано. Вставте в Direct:\n'+msg}catch(e){$('#out').textContent='Виділіть і скопіюйте:\n'+msg}});</script></body></html>
