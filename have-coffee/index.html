@@ -1,82 +1,149 @@
 <!DOCTYPE html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>HAVE coffee · меню</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;500;600&display=swap"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;overflow-x:hidden}img{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer}[hidden]{display:none!important}
-:root{--wall:#ECE8DE;--wood:#8A4B27;--ink:#17130F;--sun:#FFDD33}
-body{background:var(--wall);color:var(--ink);font:16px/1.5 Oswald,sans-serif;
- background-image:radial-gradient(rgba(0,0,0,.05) 1px,transparent 1px);background-size:5px 5px}
-.sign{text-align:center;padding:44px 16px 26px}
-.smile{width:132px;height:132px;border-radius:50%;background:var(--sun);margin:0 auto 10px;position:relative;box-shadow:0 14px 30px -12px rgba(120,90,0,.6);transition:transform .7s cubic-bezier(.3,1.6,.4,1)}
-.smile:hover{transform:rotate(360deg)}
-.smile b{position:absolute;top:38px;left:42px;width:12px;height:22px;border-radius:50%;background:var(--ink)}.smile b+b{left:78px}
-.smile u{position:absolute;left:30px;top:52px;width:72px;height:52px;border:7px solid transparent;border-bottom-color:var(--ink);border-radius:50%}
-h1{margin:0;font-weight:200;font-size:clamp(52px,14vw,128px);line-height:1;letter-spacing:.22em;padding-left:.22em}
-h1 span{display:block}h1 em{display:block;font:500 .28em/1 Oswald;letter-spacing:.5em;padding-left:.5em}
-.sign p{margin:12px 0 0;font-weight:300;letter-spacing:.04em}
-.hrs span{display:inline-block;border:1px solid var(--ink);padding:2px 12px;margin:3px}
-nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:6px;padding:10px 8px 14px;background:linear-gradient(var(--wall) 75%,transparent)}
-nav a{color:#fff;background:var(--wood);text-decoration:none;text-transform:uppercase;letter-spacing:.08em;font-size:14px;padding:5px 12px;white-space:nowrap;
- box-shadow:0 3px 0 #4d2710;background-image:repeating-linear-gradient(92deg,transparent 0 7px,rgba(0,0,0,.13) 7px 8px)}
-nav a:active{transform:translateY(3px);box-shadow:none}
-.board{max-width:1180px;margin:0 auto;padding:18px 12px;display:grid;gap:34px 46px;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr))}
-.col{scroll-margin-top:70px}.col ul{list-style:none;margin:0;padding:0}
-h2{margin:0 0 14px;font-weight:500}
-i{font-style:normal}
-.col h2 i,.slat i,.extra i{display:inline-block;background:#FCFBF7;box-shadow:0 1px 2px rgba(0,0,0,.28);text-align:center;font-style:normal}
-.col h2 i{font-size:30px;width:30px;margin-right:3px;background:var(--sun)}
-s{display:inline-block;width:.55em;text-decoration:none}
-.slat{display:flex;width:100%;align-items:flex-end;justify-content:space-between;gap:8px;background:none;border:0;padding:12px 6px 0;position:relative;text-align:left}
-.slat::after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:10px;background:var(--wood);box-shadow:0 5px 8px -3px rgba(0,0,0,.4);
- background-image:repeating-linear-gradient(177deg,transparent 0 3px,rgba(0,0,0,.18) 3px 4px)}
-.col li{margin-bottom:10px}
-.slat i{font-weight:600;font-size:18px;min-width:15px;padding:0 2px;margin-right:2px;transform-origin:bottom;transition:transform .18s,background .18s}
-.slat:hover i,.slat:focus-visible i{transform:translateY(-4px);background:var(--sun)}
-.slat:hover i:nth-child(even){transition-delay:.05s}
-.slat:focus-visible{outline:2px dashed var(--ink);outline-offset:4px}
-.w,.pr{white-space:nowrap}
-.flip i{animation:drop .5s both;animation-delay:calc(var(--k)*28ms)}
-@keyframes drop{from{opacity:0;transform:translateY(-26px) rotate(-18deg)}}
-.extra{grid-column:1/-1;text-align:center;margin:6px 0}.extra i{font-size:14px;min-width:12px;margin-right:1px;line-height:1.7}
-.shelves{max-width:1180px;margin:30px auto 0;padding:0 12px;scroll-margin-top:60px}
-.shelves h2{text-align:center;font-weight:200;font-size:46px;letter-spacing:.2em;text-transform:uppercase}
-.rack{display:grid;grid-template-columns:repeat(2,1fr)}
-.plate{background:none;border:0;padding:0 8px;display:flex;flex-direction:column;align-items:center}
-.plate img{width:min(150px,38vw);aspect-ratio:1;object-fit:cover;border-radius:50%;border:8px solid #fff;box-shadow:0 12px 18px -8px rgba(0,0,0,.45);transition:transform .35s}
-.plate:hover img{transform:translateY(-10px) rotate(7deg)}
-.plate span{align-self:stretch;margin:6px -8px 26px;padding:6px;border-top:12px solid var(--wood);text-transform:uppercase;letter-spacing:.08em}
-@media(min-width:700px){.rack{grid-template-columns:repeat(3,1fr)}}@media(min-width:1100px){.rack{grid-template-columns:repeat(6,1fr)}.plate img{width:140px}}
-footer{margin-top:30px;background:#fff;text-align:center;padding:40px 16px 30px}
-.bench{width:220px;margin:0 auto 16px;padding-bottom:28px;border-left:0;position:relative}
-.bench i{display:block;height:9px;margin-bottom:4px;background:#E7B64A;border-radius:2px}
-.bench::before,.bench::after{content:"";position:absolute;bottom:0;width:8px;height:30px;background:#777;left:22px}.bench::after{left:auto;right:22px}
-.btns a{display:inline-block;margin:4px;padding:9px 22px;background:var(--ink);color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.1em}
-.btns a:first-child{background:var(--sun);color:var(--ink)}
-small{display:block;max-width:520px;margin:18px auto 0;font:13px/1.5 sans-serif;color:#666}
-.pola{position:fixed;inset:0;z-index:20;background:rgba(20,14,8,.66);display:flex;align-items:center;justify-content:center;padding:20px}
-figure{margin:0;position:relative;background:#fff;padding:14px 14px 8px;width:min(360px,100%);transform:rotate(-2.5deg);animation:pin .45s cubic-bezier(.2,1.4,.4,1)}
-@keyframes pin{from{opacity:0;transform:translateY(-80px) rotate(12deg)}}
-figure img{width:100%;aspect-ratio:1;object-fit:cover}
-figcaption{display:flex;justify-content:space-between;gap:10px;font-size:26px;text-transform:uppercase;padding:10px 2px}
-figcaption b{white-space:nowrap}
-.tape{position:absolute;top:-14px;left:calc(50% - 55px);width:110px;height:30px;background:rgba(255,221,51,.85);transform:rotate(3deg)}
-figure button{position:absolute;right:-12px;top:-12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--ink);color:#fff;font-size:22px}
-@media(max-width:359px){.slat i{font-size:15px;min-width:12px;padding:0 1px;margin-right:1px}}
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>HAVE coffee · меню</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;500;600;700&family=Manrope:wght@500;700&display=swap"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;overflow-x:hidden}img{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer}[hidden]{display:none!important}
+:root{--y:#FFD91F;--k:#14110E;--w:#F1EEE6;--wood:#8A4B27}
+body{background:var(--w);color:var(--k);font:16px/1.5 Manrope,sans-serif}
+h1,h2,h3,nav,.card span,.card b,.tick,.chips,.cta,.btns,.info b,.res{font-family:Oswald,sans-serif}
+header{display:grid;background:#dcd9d2}
+.intro{padding:30px 20px 10px}
+.st{display:inline-block;margin:0;background:var(--k);color:#fff;padding:5px 14px;border-radius:30px;font-weight:700;font-size:13px}
+.st.on::before,.st.off::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#54e06a;margin-right:8px;animation:blink 1.4s infinite}.st.off::before{background:#ff6b57}
+@keyframes blink{50%{opacity:.3}}
+h1{margin:14px 0 8px;font-size:clamp(64px,21vw,150px);line-height:.92;font-weight:700;text-transform:uppercase}
+h1 em{font-style:normal;font-weight:200;background:var(--y);padding:0 .12em;display:inline-block;transform:rotate(-3deg);text-transform:none}
+.cta a,.btns a{display:inline-block;margin:4px 6px 4px 0;padding:11px 26px;background:var(--k);color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.1em;box-shadow:5px 5px 0 var(--y);transition:.15s}
+.cta a:active,.btns a:active{transform:translate(5px,5px);box-shadow:none}
+.scene{width:100%;height:auto;display:block}
+.t1{font:200 84px Oswald;letter-spacing:14px;fill:#2b2b2b}.t2{font:500 17px Oswald;fill:#2b2b2b}
+.door{transition:transform 1.1s cubic-bezier(.6,0,.2,1)}.open .door.l{transform:translateX(-112px)}.open .door.r{transform:translateX(112px)}
+.steam path,.steam2 path{stroke-dasharray:30 14;animation:st 2.2s linear infinite}@keyframes st{to{stroke-dashoffset:-88}}
+.swing{transform-origin:530px 150px;animation:sw 3s ease-in-out infinite alternate}@keyframes sw{from{transform:rotate(-10deg)}to{transform:rotate(10deg)}}
+.tail{transform-origin:122px 590px;animation:wag .35s ease-in-out infinite alternate}@keyframes wag{to{transform:rotate(22deg)}}
+.tick{display:flex;overflow:hidden;background:var(--y);white-space:nowrap;padding:10px 0;font-size:20px;text-transform:uppercase;border-block:3px solid var(--k)}
+.tick div{animation:run 60s linear infinite;padding-right:.3em}@keyframes run{to{transform:translateX(-100%)}}
+nav{position:sticky;top:0;z-index:8;display:flex;gap:6px;overflow-x:auto;background:var(--k);padding:10px;scrollbar-width:none}
+nav a{color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.08em;padding:3px 13px;border:1px solid #555;border-radius:30px;white-space:nowrap}
+nav a:first-child{margin-left:auto}nav a:last-child{margin-right:auto}nav a.act{background:var(--y);color:var(--k);border-color:var(--y)}
+section{scroll-margin-top:52px;padding:56px 16px;position:relative;overflow:hidden}
+h2{margin:0 auto 30px;max-width:1100px;font-size:clamp(40px,10vw,100px);line-height:1;text-transform:uppercase;font-weight:700;text-align:center}
+.spin{background:var(--k);color:#fff;text-align:center}
+.wheelbox{position:relative;width:min(340px,88vw);aspect-ratio:1;margin:0 auto}
+.wheel{position:absolute;inset:0;border-radius:50%;border:8px solid #fff;transition:transform 3.4s cubic-bezier(.12,.7,.08,1);
+ background:conic-gradient(var(--y) 0 45deg,#fff 0 90deg,var(--wood) 0 135deg,#8fbf5a 0 180deg,var(--y) 0 225deg,#fff 0 270deg,var(--wood) 0 315deg,#f08a5d 0)}
+.wheel span{position:absolute;left:50%;top:50%;width:44%;height:22px;margin-top:-11px;transform-origin:0 50%;transform:rotate(calc(var(--a) - 90deg));text-align:right;padding-right:6px;color:var(--k);font:600 14px Oswald;text-transform:uppercase;white-space:nowrap}
+.pin{position:absolute;left:50%;top:-14px;margin-left:-16px;border:16px solid transparent;border-top:34px solid #ff5a3c;border-bottom:0;z-index:2;filter:drop-shadow(0 3px 2px #0008)}
+#go{position:absolute;left:35%;top:35%;width:30%;height:30%;border-radius:50%;border:5px solid var(--k);background:var(--y);box-shadow:0 0 0 0 rgba(255,217,31,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 22px rgba(255,217,31,0)}100%{box-shadow:0 0 0 0 rgba(255,217,31,0)}}
+#go b{position:absolute;top:27%;left:33%;width:10%;height:19%;border-radius:50%;background:var(--k)}#go b+b{left:57%}
+#go u{position:absolute;left:23%;top:36%;width:54%;height:40%;border:5px solid transparent;border-bottom-color:var(--k);border-radius:50%}
+.say{margin:22px 0 0;opacity:.7}
+.res{display:flex;align-items:center;gap:14px;margin:16px auto 0;background:#fff;color:var(--k);border:0;padding:10px 18px 10px 10px;font-size:22px;text-transform:uppercase;animation:pop .5s cubic-bezier(.2,1.6,.4,1)}
+.res img{width:84px;height:84px;object-fit:cover}.res b{color:#c4511c;white-space:nowrap}
+@keyframes pop{from{opacity:0;transform:scale(.4)}}
+.grp.black{background:#2a1a10;color:#fff;background-image:repeating-linear-gradient(90deg,transparent 0 88px,rgba(0,0,0,.35) 88px 91px),repeating-linear-gradient(2deg,transparent 0 9px,rgba(255,255,255,.025) 9px 11px)}
+.grp.white{background:var(--y)}.grp.other{background:#cfe3c0}
+.cards{max-width:1100px;margin:0 auto;display:grid;gap:14px;grid-template-columns:repeat(2,1fr);perspective:900px}
+.card{position:relative;border:0;padding:0;background:#fff;color:var(--k);text-align:left;aspect-ratio:3/4;overflow:hidden;box-shadow:0 18px 30px -16px rgba(0,0,0,.6);transform:rotate(var(--r,0deg));transition:transform .25s}
+.card:nth-child(odd){--r:-1.5deg}.card:nth-child(even){--r:1.5deg}
+.card:hover{transform:translateY(-8px) rotate(0)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.card:hover img{transform:scale(1.09)}
+.card span{position:absolute;left:0;right:0;bottom:0;padding:34px 10px 10px;background:linear-gradient(transparent,rgba(10,6,3,.88));color:#fff;text-transform:uppercase;font-size:19px;line-height:1.15}
+.card b{position:absolute;right:8px;top:8px;width:58px;height:58px;border-radius:50%;background:var(--y);display:flex;align-items:center;justify-content:center;font-size:23px;transform:rotate(10deg);box-shadow:0 3px 8px #0006}
+.card b small{font-size:13px}
+.card:only-of-type{grid-column:1/-1}
+.cup{background:#3b5c73;color:#fff;text-align:center}
+.lab{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;min-height:300px}
+.lab svg{width:240px}#lay rect{transition:y .6s,height .6s,fill .4s}
+#leg{list-style:none;margin:0;padding:0;text-align:left;min-width:170px}#leg li{margin:8px 0;font-weight:700}#leg i{display:inline-block;width:20px;height:20px;border-radius:5px;margin-right:9px;vertical-align:-4px;border:2px solid #fff}
+.chips{max-width:760px;margin:20px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips button{background:transparent;color:#fff;border:1px solid #ffffff80;border-radius:30px;padding:6px 15px;text-transform:uppercase}
+.chips button[aria-pressed=true]{background:var(--y);color:var(--k);border-color:var(--y)}
+.fine{opacity:.65;font-size:13px}
+.sweet{background:#fff}
+.case{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);border:10px solid var(--wood);border-radius:120px 120px 8px 8px;padding:40px 6px 6px;background:linear-gradient(115deg,#eef6f8 0 30%,#fff 30% 38%,#eef6f8 38% 62%,#fff 62% 66%,#eef6f8 66%)}
+.dish{background:none;border:0;padding:12px 6px 0;text-align:center;font:600 17px Oswald;text-transform:uppercase}
+.dish img{width:100%;max-width:200px;margin:0 auto;aspect-ratio:1;object-fit:cover;border-radius:50% 50% 14px 14px;box-shadow:0 14px 16px -10px #0008;transition:transform .3s}
+.dish:hover img{transform:translateY(-10px) scale(1.04)}
+.dish span{display:block;margin:10px -6px 0;padding:8px 0;border-bottom:9px solid var(--wood)}
+.wall{background:var(--w);background-image:radial-gradient(#0000000f 1px,transparent 1px);background-size:5px 5px}
+.board{max-width:1100px;margin:0 auto;display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.board ul{list-style:none;margin:0;padding:0}.board li{border-bottom:8px solid var(--wood);margin-bottom:6px}
+.board button{display:flex;justify-content:space-between;align-items:flex-end;gap:6px;width:100%;background:none;border:0;padding:8px 2px 0;font:600 16px Oswald}
+.board i{display:inline-block;font-style:normal;background:#fff;box-shadow:0 1px 2px #0005;min-width:13px;margin-right:2px;text-align:center}.board s{display:inline-block;width:.5em;text-decoration:none}
+.board button:hover i{background:var(--y)}
+.wall>p{text-align:center;margin-top:24px}
+footer{background:var(--y);padding:60px 18px 30px;text-align:center}
+.info{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:20px}.info p{margin:0;background:#fff;padding:12px 20px}.info b{display:block;text-transform:uppercase}
+small{display:block;max-width:560px;margin:22px auto 0;font-size:12px}small a{color:inherit}
+.view{position:fixed;inset:0;z-index:20;background:#140d08d9;display:flex;align-items:center;justify-content:center;padding:18px}
+.box{position:relative;width:min(380px,100%);background:#fff;animation:flip .5s}
+@keyframes flip{from{opacity:0;transform:perspective(800px) rotateY(80deg)}}
+.box img{width:100%;aspect-ratio:1;object-fit:cover}.box div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px}
+.box h3{margin:0;font-size:28px;text-transform:uppercase}.box p{margin:0;font:700 28px Oswald;white-space:nowrap}
+.box button{position:absolute;right:10px;top:10px;width:40px;height:40px;border-radius:50%;border:0;background:var(--y);font-size:24px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}.case{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:960px){header{grid-template-columns:1fr minmax(0,620px);align-items:center;padding:20px 4vw 0;gap:20px}.black .cards{grid-template-columns:repeat(6,1fr)}.white .cards,.other .cards{grid-template-columns:repeat(5,1fr)}.card:only-of-type{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style></head><body>
-<header class="sign"><div class="smile" aria-hidden="true"><b></b><b></b><u></u></div>
-<h1><span>HAVE</span> <em>coffee</em></h1><p>кав’ярня на проспекті Яворницького, 70а</p>
-<p class="hrs"><span>пн–пт 8:00–21:00</span><span>сб–нд 9:00–21:00</span><span>pet friendly</span></p></header>
-<nav><a href="#black">чорна</a><a href="#white">біла</a><a href="#other">не кава</a><a href="#sweet">до кави</a></nav>
-<main class="board"><section id="black" class="col"><h2><i>Ч</i><i>О</i><i>Р</i><i>Н</i><i>А</i></h2><ul><li><button class="slat" data-n="Еспресо" data-p="" data-i="img/espresso.webp" aria-label="Еспресо "><span class="w"><i>Е</i><i>С</i><i>П</i><i>Р</i><i>Е</i><i>С</i><i>О</i></span><span class="pr"></span></button></li><li><button class="slat" data-n="Капучіно" data-p="" data-i="img/cappuccino.webp" aria-label="Капучіно "><span class="w"><i>К</i><i>А</i><i>П</i><i>У</i><i>Ч</i><i>І</i><i>Н</i><i>О</i></span><span class="pr"></span></button></li><li><button class="slat" data-n="Хенд брю" data-p="50" data-i="img/v60.webp" aria-label="Хенд брю 50"><span class="w"><i>Х</i><i>Е</i><i>Н</i><i>Д</i><s></s><i>Б</i><i>Р</i><i>Ю</i></span><span class="pr"><i>5</i><i>0</i></span></button></li><li><button class="slat" data-n="Колд брю" data-p="55" data-i="img/coldbrew.webp" aria-label="Колд брю 55"><span class="w"><i>К</i><i>О</i><i>Л</i><i>Д</i><s></s><i>Б</i><i>Р</i><i>Ю</i></span><span class="pr"><i>5</i><i>5</i></span></button></li><li><button class="slat" data-n="Еспресо тонік" data-p="65" data-i="img/tonic.webp" aria-label="Еспресо тонік 65"><span class="w"><i>Е</i><i>С</i><i>П</i><i>Р</i><i>Е</i><i>С</i><i>О</i><s></s><i>Т</i><i>О</i><i>Н</i><i>І</i><i>К</i></span><span class="pr"><i>6</i><i>5</i></span></button></li><li><button class="slat" data-n="Еспресо саур" data-p="65" data-i="img/icelatte.webp" aria-label="Еспресо саур 65"><span class="w"><i>Е</i><i>С</i><i>П</i><i>Р</i><i>Е</i><i>С</i><i>О</i><s></s><i>С</i><i>А</i><i>У</i><i>Р</i></span><span class="pr"><i>6</i><i>5</i></span></button></li><li><button class="slat" data-n="Нітро кава" data-p="65" data-i="img/filter.webp" aria-label="Нітро кава 65"><span class="w"><i>Н</i><i>І</i><i>Т</i><i>Р</i><i>О</i><s></s><i>К</i><i>А</i><i>В</i><i>А</i></span><span class="pr"><i>6</i><i>5</i></span></button></li></ul></section><section id="white" class="col"><h2><i>Б</i><i>І</i><i>Л</i><i>А</i></h2><ul><li><button class="slat" data-n="Лате" data-p="50" data-i="img/latte.webp" aria-label="Лате 50"><span class="w"><i>Л</i><i>А</i><i>Т</i><i>Е</i></span><span class="pr"><i>5</i><i>0</i></span></button></li><li><button class="slat" data-n="Флет вайт" data-p="50" data-i="img/flatwhite.webp" aria-label="Флет вайт 50"><span class="w"><i>Ф</i><i>Л</i><i>Е</i><i>Т</i><s></s><i>В</i><i>А</i><i>Й</i><i>Т</i></span><span class="pr"><i>5</i><i>0</i></span></button></li><li><button class="slat" data-n="Раф кава" data-p="55" data-i="img/raf.webp" aria-label="Раф кава 55"><span class="w"><i>Р</i><i>А</i><i>Ф</i><s></s><i>К</i><i>А</i><i>В</i><i>А</i></span><span class="pr"><i>5</i><i>5</i></span></button></li><li><button class="slat" data-n="Колд вайт" data-p="55" data-i="img/frappe.webp" aria-label="Колд вайт 55"><span class="w"><i>К</i><i>О</i><i>Л</i><i>Д</i><s></s><i>В</i><i>А</i><i>Й</i><i>Т</i></span><span class="pr"><i>5</i><i>5</i></span></button></li><li><button class="slat" data-n="Маття" data-p="50" data-i="img/matcha.webp" aria-label="Маття 50"><span class="w"><i>М</i><i>А</i><i>Т</i><i>Т</i><i>Я</i></span><span class="pr"><i>5</i><i>0</i></span></button></li><li><button class="slat" data-n="Какао" data-p="50" data-i="img/cocoa.webp" aria-label="Какао 50"><span class="w"><i>К</i><i>А</i><i>К</i><i>А</i><i>О</i></span><span class="pr"><i>5</i><i>0</i></span></button></li></ul></section><section id="other" class="col"><h2><i>Н</i><i>Е</i><s></s><i>К</i><i>А</i><i>В</i><i>А</i></h2><ul><li><button class="slat" data-n="Чай" data-p="50" data-i="img/tea.webp" aria-label="Чай 50"><span class="w"><i>Ч</i><i>А</i><i>Й</i></span><span class="pr"><i>5</i><i>0</i></span></button></li><li><button class="slat" data-n="Лимонад" data-p="65" data-i="img/lemonade.webp" aria-label="Лимонад 65"><span class="w"><i>Л</i><i>И</i><i>М</i><i>О</i><i>Н</i><i>А</i><i>Д</i></span><span class="pr"><i>6</i><i>5</i></span></button></li><li><button class="slat" data-n="Фреш" data-p="65" data-i="img/juice.webp" aria-label="Фреш 65"><span class="w"><i>Ф</i><i>Р</i><i>Е</i><i>Ш</i></span><span class="pr"><i>6</i><i>5</i></span></button></li></ul></section>
-<p class="extra"><i>Б</i><i>Е</i><i>З</i><i>Л</i><i>А</i><i>К</i><i>Т</i><i>О</i><i>З</i><i>Н</i><i>Е</i><s></s><i>+</i><i>1</i><i>0</i><s></s><s></s><i>В</i><i>Е</i><i>Г</i><i>А</i><i>Н</i><s></s><i>+</i><i>2</i><i>0</i></p></main>
-<section id="sweet" class="shelves"><h2>До кави</h2><div class="rack"><button class="plate" data-n="Наполеон" data-p="" data-i="img/napoleon.webp"><img src="img/napoleon.webp" alt="Наполеон" loading="lazy"><span>Наполеон</span></button><button class="plate" data-n="Лимонний тарт" data-p="" data-i="img/tart.webp"><img src="img/tart.webp" alt="Лимонний тарт" loading="lazy"><span>Лимонний тарт</span></button><button class="plate" data-n="Синабон" data-p="" data-i="img/cinnabon.webp"><img src="img/cinnabon.webp" alt="Синабон" loading="lazy"><span>Синабон</span></button><button class="plate" data-n="Кіш" data-p="" data-i="img/quiche.webp"><img src="img/quiche.webp" alt="Кіш" loading="lazy"><span>Кіш</span></button><button class="plate" data-n="Брауні" data-p="" data-i="img/brownie.webp"><img src="img/brownie.webp" alt="Брауні" loading="lazy"><span>Брауні</span></button><button class="plate" data-n="Чізкейк" data-p="" data-i="img/cheesecake.webp"><img src="img/cheesecake.webp" alt="Чізкейк" loading="lazy"><span>Чізкейк</span></button></div></section>
-<footer><div class="bench" aria-hidden="true"><i></i><i></i><i></i></div>
-<p><b>Чекаємо біля жовтої лавки</b><br>пр. Дмитра Яворницького, 70а</p>
+<header><div class="intro"><p class="st" id="st">пр. Яворницького, 70а</p><h1>HAVE<br><em>a nice</em><br>coffee</h1>
+<p>Кав’ярня з жовтою усмішкою в самому центрі. Заходьте, з песиками теж.</p>
+<p class="cta"><a href="#spin">Що випити?</a><a href="#white">Меню</a></p></div><svg class="scene" viewBox="0 0 600 640" role="img" aria-label="Малюнок фасаду HAVE coffee з жовтою лавкою">
+<defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#47525a"/><stop offset=".5" stop-color="#2b2f33"/><stop offset="1" stop-color="#3f3a33"/></linearGradient>
+<radialGradient id="lamp"><stop offset="0" stop-color="#ffd98a" stop-opacity=".95"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="640" fill="#dcd9d2"/><g stroke="#c4c0b7" stroke-width="2"><path d="M0 70H600M0 135H600M150 0V135M450 0V135"/></g>
+<rect x="30" y="140" width="540" height="430" fill="url(#gl)"/>
+<g class="inside"><rect x="185" y="215" width="230" height="150" fill="#e9e4d8"/>
+<rect x="200" y="238" width="92" height="6" fill="#8a4b27"/><rect x="204" y="229" width="34" height="8" fill="#2a241f"/><rect x="305" y="238" width="92" height="6" fill="#8a4b27"/><rect x="309" y="229" width="41" height="8" fill="#2a241f"/><rect x="200" y="258" width="92" height="6" fill="#8a4b27"/><rect x="204" y="249" width="47" height="8" fill="#2a241f"/><rect x="305" y="258" width="92" height="6" fill="#8a4b27"/><rect x="309" y="249" width="54" height="8" fill="#2a241f"/><rect x="200" y="278" width="92" height="6" fill="#8a4b27"/><rect x="204" y="269" width="60" height="8" fill="#2a241f"/><rect x="305" y="278" width="92" height="6" fill="#8a4b27"/><rect x="309" y="269" width="37" height="8" fill="#2a241f"/><rect x="200" y="298" width="92" height="6" fill="#8a4b27"/><rect x="204" y="289" width="43" height="8" fill="#2a241f"/><rect x="305" y="298" width="92" height="6" fill="#8a4b27"/><rect x="309" y="289" width="50" height="8" fill="#2a241f"/><rect x="200" y="318" width="92" height="6" fill="#8a4b27"/><rect x="204" y="309" width="56" height="8" fill="#2a241f"/><rect x="305" y="318" width="92" height="6" fill="#8a4b27"/><rect x="309" y="309" width="63" height="8" fill="#2a241f"/><rect x="200" y="338" width="92" height="6" fill="#8a4b27"/><rect x="204" y="329" width="39" height="8" fill="#2a241f"/><rect x="305" y="338" width="92" height="6" fill="#8a4b27"/><rect x="309" y="329" width="46" height="8" fill="#2a241f"/>
+<rect x="70" y="430" width="460" height="130" fill="#f2efe8"/><rect x="60" y="415" width="480" height="20" fill="#a2603a"/>
+<g fill="#9aa0a4"><rect x="345" y="368" width="96" height="48" rx="6"/><rect x="356" y="380" width="12" height="36" fill="#555"/><rect x="418" y="380" width="12" height="36" fill="#555"/></g>
+<g fill="#fff"><rect x="246" y="392" width="20" height="23" rx="3"/><rect x="272" y="392" width="20" height="23" rx="3"/><rect x="298" y="398" width="18" height="17" rx="3"/></g>
+<g class="steam" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M256 386q-10-12 0-22t0-22"/><path d="M282 386q-10-12 0-22t0-22"/></g></g>
+<g class="lamps"><path d="M115 140V220" stroke="#111" stroke-width="2"/><circle cx="115" cy="232" r="42" fill="url(#lamp)"/><circle cx="115" cy="230" r="11" fill="#ffe2a3"/><path d="M485 140V200" stroke="#111" stroke-width="2"/><circle cx="485" cy="212" r="42" fill="url(#lamp)"/><circle cx="485" cy="210" r="11" fill="#ffe2a3"/><path d="M300 140V165" stroke="#111" stroke-width="2"/><circle cx="300" cy="177" r="42" fill="url(#lamp)"/><circle cx="300" cy="175" r="11" fill="#ffe2a3"/></g>
+<g stroke="#e8e6e0" stroke-width="7" fill="none"><rect x="30" y="140" width="540" height="430"/><path d="M60 150V560" /><path d="M170 150V560" /><path d="M430 150V560" /><path d="M540 150V560" /><path d="M30 205H570"/></g>
+<g class="door l"><rect x="170" y="205" width="130" height="355" fill="#cfe3ea" opacity=".22" stroke="#e8e6e0" stroke-width="7"/><rect x="282" y="370" width="8" height="60" rx="4" fill="#e8e6e0"/></g>
+<g class="door r"><rect x="300" y="205" width="130" height="355" fill="#cfe3ea" opacity=".22" stroke="#e8e6e0" stroke-width="7"/><rect x="310" y="370" width="8" height="60" rx="4" fill="#e8e6e0"/></g>
+<text x="300" y="110" text-anchor="middle" class="t1">HAVE</text><text x="300" y="130" text-anchor="middle" class="t2">c o f f e e</text>
+<g class="swing"><path d="M530 150V172" stroke="#222" stroke-width="3"/><circle cx="530" cy="205" r="34" fill="#FFD91F"/><circle cx="520" cy="196" r="4"/><circle cx="540" cy="196" r="4"/><path d="M513 212q17 18 34 0" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/></g>
+<rect y="570" width="600" height="70" fill="#b9a99a"/><g stroke="#a5948a" stroke-width="2"><path d="M0 594H600M0 618H600M80 570v24M220 594v24M380 570v24M500 594v24M140 618v22M440 618v22"/></g>
+<g><rect x="42" y="528" width="54" height="52" rx="6" fill="#8d8d8d"/><g fill="#4f7a3f"><circle cx="69" cy="505" r="30"/><circle cx="50" cy="520" r="18"/><circle cx="90" cy="518" r="19"/></g></g>
+<g><g fill="#E9B93F"><rect x="392" y="520" width="170" height="11" rx="3"/><rect x="392" y="536" width="170" height="11" rx="3"/><rect x="386" y="562" width="182" height="14" rx="3"/></g><g fill="#6f6f6f"><rect x="404" y="576" width="9" height="34"/><rect x="540" y="576" width="9" height="34"/><rect x="404" y="547" width="6" height="16"/><rect x="542" y="547" width="6" height="16"/></g></g>
+<g class="dog" fill="#b9772f"><ellipse cx="148" cy="588" rx="30" ry="24"/><circle cx="163" cy="552" r="19"/><path d="M148 540l-4-18 17 11zM171 535l14-12 0 22z"/><ellipse cx="179" cy="558" rx="10" ry="7" fill="#f0d9b5"/><circle cx="186" cy="555" r="3.5" fill="#222"/><circle cx="167" cy="547" r="3" fill="#222"/><path class="tail" d="M122 590q-26-6-24-32" fill="none" stroke="#b9772f" stroke-width="10" stroke-linecap="round"/><rect x="148" y="594" width="10" height="24" rx="5"/><rect x="163" y="594" width="10" height="24" rx="5"/></g>
+</svg></header>
+<div class="tick" aria-hidden="true"><div>HAVE a nice day ☺ pet friendly ☺ кава · кекси · смаколики ☺ пр. Яворницького, 70а ☺ HAVE a nice day ☺ pet friendly ☺ кава · кекси · смаколики ☺ пр. Яворницького, 70а ☺ HAVE a nice day ☺ pet friendly ☺ кава · кекси · смаколики ☺ пр. Яворницького, 70а ☺ HAVE a nice day ☺ pet friendly ☺ кава · кекси · смаколики ☺ пр. Яворницького, 70а ☺ </div><div>HAVE a nice day ☺ pet friendly ☺ кава · кекси · смаколики ☺ пр. Яворницького, 70а ☺ HAVE a nice day ☺ pet friendly ☺ кава · кекси · смаколики ☺ пр. Яворницького, 70а ☺ HAVE a nice day ☺ pet friendly ☺ кава · кекси · смаколики ☺ пр. Яворницького, 70а ☺ HAVE a nice day ☺ pet friendly ☺ кава · кекси · смаколики ☺ пр. Яворницького, 70а ☺ </div></div>
+<nav><a href="#spin">колесо</a><a href="#black">чорна</a><a href="#white">біла</a><a href="#other">не кава</a><a href="#cup">в чашці</a><a href="#sweet">вітрина</a><a href="#board">дошка</a></nav>
+<section id="spin" class="spin"><h2 data-w="Не знаєш, що взяти?">Не знаєш, що взяти?</h2>
+<div class="wheelbox"><i class="pin"></i><div class="wheel"><span style="--a:22.5deg">Лате</span><span style="--a:67.5deg">Раф кава</span><span style="--a:112.5deg">Еспресо тонік</span><span style="--a:157.5deg">Маття</span><span style="--a:202.5deg">Флет вайт</span><span style="--a:247.5deg">Колд брю</span><span style="--a:292.5deg">Какао</span><span style="--a:337.5deg">Лимонад</span></div><button id="go" aria-label="Крутити колесо"><b></b><b></b><u></u></button></div>
+<p class="say">Натисни на усмішку</p><button class="res" id="res" hidden><img alt=""><span></span><b></b></button></section>
+<section id="black" class="grp black"><h2 data-w="Чорна">Чорна</h2><div class="cards"><button class="card" data-n="Еспресо"><img src="img/espresso.webp" alt="" loading="lazy"><span>Еспресо</span></button><button class="card" data-n="Хенд брю"><img src="img/v60.webp" alt="" loading="lazy"><span>Хенд брю</span><b>50<small>₴</small></b></button><button class="card" data-n="Колд брю"><img src="img/coldbrew.webp" alt="" loading="lazy"><span>Колд брю</span><b>55<small>₴</small></b></button><button class="card" data-n="Нітро кава"><img src="img/filter.webp" alt="" loading="lazy"><span>Нітро кава</span><b>65<small>₴</small></b></button><button class="card" data-n="Еспресо тонік"><img src="img/tonic.webp" alt="" loading="lazy"><span>Еспресо тонік</span><b>65<small>₴</small></b></button><button class="card" data-n="Еспресо саур"><img src="img/icelatte.webp" alt="" loading="lazy"><span>Еспресо саур</span><b>65<small>₴</small></b></button></div></section><section id="white" class="grp white"><h2 data-w="Біла">Біла</h2><div class="cards"><button class="card" data-n="Капучіно"><img src="img/cappuccino.webp" alt="" loading="lazy"><span>Капучіно</span></button><button class="card" data-n="Лате"><img src="img/latte.webp" alt="" loading="lazy"><span>Лате</span><b>50<small>₴</small></b></button><button class="card" data-n="Флет вайт"><img src="img/flatwhite.webp" alt="" loading="lazy"><span>Флет вайт</span><b>50<small>₴</small></b></button><button class="card" data-n="Раф кава"><img src="img/raf.webp" alt="" loading="lazy"><span>Раф кава</span><b>55<small>₴</small></b></button><button class="card" data-n="Колд вайт"><img src="img/frappe.webp" alt="" loading="lazy"><span>Колд вайт</span><b>55<small>₴</small></b></button></div></section><section id="other" class="grp other"><h2 data-w="Не кава">Не кава</h2><div class="cards"><button class="card" data-n="Маття"><img src="img/matcha.webp" alt="" loading="lazy"><span>Маття</span><b>50<small>₴</small></b></button><button class="card" data-n="Какао"><img src="img/cocoa.webp" alt="" loading="lazy"><span>Какао</span><b>50<small>₴</small></b></button><button class="card" data-n="Чай"><img src="img/tea.webp" alt="" loading="lazy"><span>Чай</span><b>50<small>₴</small></b></button><button class="card" data-n="Лимонад"><img src="img/lemonade.webp" alt="" loading="lazy"><span>Лимонад</span><b>65<small>₴</small></b></button><button class="card" data-n="Фреш"><img src="img/juice.webp" alt="" loading="lazy"><span>Фреш</span><b>65<small>₴</small></b></button></div></section>
+<section id="cup" class="cup"><h2 data-w="Що в чашці">Що в чашці</h2>
+<div class="lab"><svg viewBox="0 0 260 300" aria-hidden="true"><defs><clipPath id="in"><path d="M42 40h160l-16 218q-2 20-22 20H80q-20 0-22-20z"/></clipPath></defs>
+<g class="steam2" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".6"><path d="M95 30q-14-14 0-26M125 32q-14-14 0-26M155 30q-14-14 0-26"/></g>
+<g clip-path="url(#in)"><rect x="30" y="30" width="200" height="260" fill="#fff" opacity=".1"/><g id="lay"></g></g>
+<path d="M42 40h160l-16 218q-2 20-22 20H80q-20 0-22-20z" fill="none" stroke="#fff" stroke-width="6"/><path d="M200 80h16q30 0 24 44t-48 52" fill="none" stroke="#fff" stroke-width="6"/></svg>
+<ul id="leg"></ul></div>
+<div class="chips"><button data-cup="Еспресо">Еспресо</button><button data-cup="Капучіно">Капучіно</button><button data-cup="Лате">Лате</button><button data-cup="Флет вайт">Флет вайт</button><button data-cup="Раф кава">Раф кава</button><button data-cup="Колд вайт">Колд вайт</button><button data-cup="Маття">Маття</button><button data-cup="Какао">Какао</button><button data-cup="Хенд брю">Хенд брю</button><button data-cup="Колд брю">Колд брю</button><button data-cup="Еспресо тонік">Еспресо тонік</button><button data-cup="Еспресо саур">Еспресо саур</button><button data-cup="Нітро кава">Нітро кава</button><button data-cup="Чай">Чай</button><button data-cup="Лимонад">Лимонад</button><button data-cup="Фреш">Фреш</button></div>
+<p class="fine">Приблизна будова напою, як його зазвичай готують.</p></section>
+<section id="sweet" class="sweet"><h2 data-w="Вітрина">Вітрина</h2><div class="case"><button class="dish" data-n="Наполеон"><img src="img/napoleon.webp" alt="" loading="lazy"><span>Наполеон</span></button><button class="dish" data-n="Лимонний тарт"><img src="img/lemontart.svg" alt="" loading="lazy"><span>Лимонний тарт</span></button><button class="dish" data-n="Синабон"><img src="img/cinnabon.webp" alt="" loading="lazy"><span>Синабон</span></button><button class="dish" data-n="Кіш"><img src="img/quiche.webp" alt="" loading="lazy"><span>Кіш</span></button><button class="dish" data-n="Брауні"><img src="img/brownie.webp" alt="" loading="lazy"><span>Брауні</span></button><button class="dish" data-n="Чізкейк"><img src="img/cheesecake.webp" alt="" loading="lazy"><span>Чізкейк</span></button></div></section>
+<section id="board" class="wall"><h2 data-w="Наша дошка">Наша дошка</h2><div class="board"><ul><li><button data-n="Еспресо"><span><i>Е</i><i>С</i><i>П</i><i>Р</i><i>Е</i><i>С</i><i>О</i></span><span></span></button></li><li><button data-n="Хенд брю"><span><i>Х</i><i>Е</i><i>Н</i><i>Д</i><s></s><i>Б</i><i>Р</i><i>Ю</i></span><span><i>5</i><i>0</i></span></button></li><li><button data-n="Колд брю"><span><i>К</i><i>О</i><i>Л</i><i>Д</i><s></s><i>Б</i><i>Р</i><i>Ю</i></span><span><i>5</i><i>5</i></span></button></li><li><button data-n="Нітро кава"><span><i>Н</i><i>І</i><i>Т</i><i>Р</i><i>О</i><s></s><i>К</i><i>А</i><i>В</i><i>А</i></span><span><i>6</i><i>5</i></span></button></li><li><button data-n="Еспресо тонік"><span><i>Е</i><i>С</i><i>П</i><i>Р</i><i>Е</i><i>С</i><i>О</i><s></s><i>Т</i><i>О</i><i>Н</i><i>І</i><i>К</i></span><span><i>6</i><i>5</i></span></button></li><li><button data-n="Еспресо саур"><span><i>Е</i><i>С</i><i>П</i><i>Р</i><i>Е</i><i>С</i><i>О</i><s></s><i>С</i><i>А</i><i>У</i><i>Р</i></span><span><i>6</i><i>5</i></span></button></li></ul><ul><li><button data-n="Капучіно"><span><i>К</i><i>А</i><i>П</i><i>У</i><i>Ч</i><i>І</i><i>Н</i><i>О</i></span><span></span></button></li><li><button data-n="Лате"><span><i>Л</i><i>А</i><i>Т</i><i>Е</i></span><span><i>5</i><i>0</i></span></button></li><li><button data-n="Флет вайт"><span><i>Ф</i><i>Л</i><i>Е</i><i>Т</i><s></s><i>В</i><i>А</i><i>Й</i><i>Т</i></span><span><i>5</i><i>0</i></span></button></li><li><button data-n="Раф кава"><span><i>Р</i><i>А</i><i>Ф</i><s></s><i>К</i><i>А</i><i>В</i><i>А</i></span><span><i>5</i><i>5</i></span></button></li><li><button data-n="Колд вайт"><span><i>К</i><i>О</i><i>Л</i><i>Д</i><s></s><i>В</i><i>А</i><i>Й</i><i>Т</i></span><span><i>5</i><i>5</i></span></button></li></ul><ul><li><button data-n="Маття"><span><i>М</i><i>А</i><i>Т</i><i>Т</i><i>Я</i></span><span><i>5</i><i>0</i></span></button></li><li><button data-n="Какао"><span><i>К</i><i>А</i><i>К</i><i>А</i><i>О</i></span><span><i>5</i><i>0</i></span></button></li><li><button data-n="Чай"><span><i>Ч</i><i>А</i><i>Й</i></span><span><i>5</i><i>0</i></span></button></li><li><button data-n="Лимонад"><span><i>Л</i><i>И</i><i>М</i><i>О</i><i>Н</i><i>А</i><i>Д</i></span><span><i>6</i><i>5</i></span></button></li><li><button data-n="Фреш"><span><i>Ф</i><i>Р</i><i>Е</i><i>Ш</i></span><span><i>6</i><i>5</i></span></button></li></ul></div><p>безлактозне +10 ₴ · веганське +20 ₴</p></section>
+<footer><h2>Чекаємо біля<br>жовтої лавки</h2>
+<div class="info"><p><b>Пн–Пт</b>8:00 – 21:00</p><p><b>Сб–Нд</b>9:00 – 21:00</p><p><b>Адреса</b>пр. Яворницького, 70а</p></div>
 <p class="btns"><a href="https://www.google.com/maps/search/?api=1&query=Have+Coffee+Яворницького+70а+Дніпро">Маршрут</a><a href="https://www.instagram.com/have.coffee/">Instagram</a></p>
-<small>Демо-версія. Напої та ціни з фото дошки меню на Google Картах (2021 р.), перед запуском оновимо. Фото ілюстративні. <a href="credits.html">Автори фото</a></small></footer>
-<div class="pola" hidden><figure role="dialog" aria-modal="true"><i class="tape"></i><img alt=""><figcaption><span></span><b></b></figcaption><button type="button" aria-label="Закрити">×</button></figure></div><script>
-const v=document.querySelector('.pola');
-document.addEventListener('click',ev=>{const b=ev.target.closest('[data-n]');
- if(b){v.querySelector('img').src=b.dataset.i;v.querySelector('img').alt=b.dataset.n;v.querySelector('span').textContent=b.dataset.n;
-  v.querySelector('b').textContent=b.dataset.p?b.dataset.p+' грн':'';v.hidden=false;v.querySelector('button').focus()}
- else if(ev.target===v||ev.target.closest('figure button'))v.hidden=true});
+<small>Демо-версія. Напої та ціни з фото дошки меню на Google Картах (2021 р.), перед запуском оновимо. Фото ілюстративні, фасад намальований. <a href="credits.html">Автори фото</a></small></footer>
+<div class="view" hidden><div class="box" role="dialog" aria-modal="true"><img alt=""><div><h3></h3><p></p></div><button aria-label="Закрити">×</button></div></div><script>const D={"Еспресо": ["", "img/espresso.webp", [["esp", 30]]], "Капучіно": ["", "img/cappuccino.webp", [["esp", 25], ["milk", 35], ["foam", 35]]], "Лате": ["50", "img/latte.webp", [["esp", 18], ["milk", 62], ["foam", 14]]], "Флет вайт": ["50", "img/flatwhite.webp", [["esp", 36], ["milk", 52], ["foam", 8]]], "Раф кава": ["55", "img/raf.webp", [["esp", 24], ["cream", 58], ["foam", 12]]], "Колд вайт": ["55", "img/frappe.webp", [["cold", 34], ["milk", 56]]], "Маття": ["50", "img/matcha.webp", [["matcha", 30], ["milk", 50], ["foam", 14]]], "Какао": ["50", "img/cocoa.webp", [["choc", 72], ["foam", 18]]], "Хенд брю": ["50", "img/v60.webp", [["brew", 74]]], "Колд брю": ["55", "img/coldbrew.webp", [["cold", 80]]], "Еспресо тонік": ["65", "img/tonic.webp", [["tonic", 62], ["esp", 26]]], "Еспресо саур": ["65", "img/icelatte.webp", [["sour", 55], ["esp", 28]]], "Нітро кава": ["65", "img/filter.webp", [["cold", 72], ["foam", 16]]], "Чай": ["50", "img/tea.webp", [["tea", 82]]], "Лимонад": ["65", "img/lemonade.webp", [["lemon", 84]]], "Фреш": ["65", "img/juice.webp", [["juice", 84]]], "Наполеон": ["", "img/napoleon.webp", []], "Лимонний тарт": ["", "img/lemontart.svg", []], "Синабон": ["", "img/cinnabon.webp", []], "Кіш": ["", "img/quiche.webp", []], "Брауні": ["", "img/brownie.webp", []], "Чізкейк": ["", "img/cheesecake.webp", []]},W=["Лате", "Раф кава", "Еспресо тонік", "Маття", "Флет вайт", "Колд брю", "Какао", "Лимонад"];
+const $=s=>document.querySelector(s),q=s=>[...document.querySelectorAll(s)];
+const C={esp:['#3b1d0e','еспресо'],milk:['#d9b48c','молоко'],foam:['#fbf1e0','піна'],cream:['#efd3a2','вершки'],cold:['#5a2c12','холодна кава'],matcha:['#7fa844','маття'],choc:['#6b3a22','какао з молоком'],brew:['#7a3b16','фільтр-кава'],tonic:['#cfe9f2','тонік і лід'],sour:['#f1c84b','лимонний мікс'],tea:['#c8862e','чай'],lemon:['#f4d94e','лимонад'],juice:['#f59a23','свіжий сік']};
+function cup(n){const L=D[n][2];let y=278,g='',l='';for(let k=0;k<3;k++){const x=L[k],h=x?x[1]/100*238:0;y-=h;g+=`<rect x="30" width="200" y="${y}" height="${h}" fill="${x?C[x[0]][0]:'#fff'}"></rect>`;if(x)l=`<li><i style="background:${C[x[0]][0]}"></i>${C[x[0]][1]}</li>`+l}
+ const lay=$('#lay');if(!lay.children.length)lay.innerHTML=g;else{const t=document.createElement('div');t.innerHTML='<svg>'+g+'</svg>';[...t.querySelectorAll('rect')].forEach((r,i)=>['y','height','fill'].forEach(a=>{lay.children[i].setAttribute(a,r.getAttribute(a));lay.children[i].style.setProperty(a==='fill'?'fill':a,a==='fill'?r.getAttribute(a):r.getAttribute(a)+'px')}))}
+ $('#leg').innerHTML=l;q('[data-cup]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cup===n))}
+cup('Лате');
+const v=$('.view');function show(n){const[p,i]=D[n];v.querySelector('img').src=i;v.querySelector('img').alt=n;v.querySelector('h3').textContent=n;v.querySelector('p').textContent=p?p+' ₴':'';v.hidden=false;v.querySelector('button').focus()}
+let turn=0,busy=false,pick='';
+$('#go').addEventListener('click',()=>{if(busy)return;busy=true;const i=Math.random()*W.length|0;turn+=1800+((360-(i*45+22.5))-turn%360+360)%360;$('.wheel').style.transform=`rotate(${turn}deg)`;$('#res').hidden=true;$('.say').textContent='крутиться…';
+ setTimeout(()=>{busy=false;pick=W[i];const r=$('#res');r.querySelector('img').src=D[pick][1];r.querySelector('span').textContent=pick;r.querySelector('b').textContent=D[pick][0]?D[pick][0]+' ₴':'';r.hidden=false;$('.say').textContent='Сьогодні твій напій:'},3500)});
+document.addEventListener('click',ev=>{const c=ev.target.closest('[data-cup]'),b=ev.target.closest('[data-n]');
+ if(c)cup(c.dataset.cup);else if(b)show(b.dataset.n);else if(ev.target.closest('#res'))show(pick);else if(ev.target===v||ev.target.closest('.box button'))v.hidden=true});
 addEventListener('keydown',ev=>{if(ev.key==='Escape')v.hidden=true});
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('flip');io.unobserve(x.target)}}),{rootMargin:'0px 0px -30px'});
-document.querySelectorAll('.slat,.col h2').forEach(s=>{s.querySelectorAll('i').forEach((t,k)=>t.style.setProperty('--k',k));io.observe(s)});</script></body></html>
+setTimeout(()=>$('.scene').classList.add('open'),900);$('.scene').addEventListener('click',()=>$('.scene').classList.toggle('open'));
+try{const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Kyiv',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+ const we=p.weekday==='Sat'||p.weekday==='Sun',h=+p.hour,on=h>=(we?9:8)&&h<21;$('#st').className='st '+(on?'on':'off');$('#st').textContent=on?'Зараз відчинено, до 21:00':'Зараз зачинено, відкриємо о '+((h>=21?(p.weekday==='Fri'||p.weekday==='Sat'):we)?'9:00':'8:00')}catch(e){}
+const nav=q('nav a');new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)nav.forEach(a=>a.classList.toggle('act',a.hash==='#'+x.target.id))}),{rootMargin:'-40% 0px -55% 0px'}).observe&&(()=>{const o=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)nav.forEach(a=>a.classList.toggle('act',a.hash==='#'+x.target.id))}),{rootMargin:'-40% 0px -55% 0px'});q('section[id]').forEach(s=>o.observe(s))})();
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.animate([{opacity:0,transform:'translateY(50px) rotate(6deg)'},{opacity:1}],{duration:600,easing:'cubic-bezier(.2,1.2,.4,1)',delay:(+x.target.dataset.d||0)});io.unobserve(x.target)}}));
+q('.card,.dish').forEach((c,i)=>{c.dataset.d=(i%3)*90;io.observe(c)});</script></body></html>
